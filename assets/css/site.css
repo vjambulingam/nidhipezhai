@@ -80,11 +80,8 @@ main[tabindex="-1"]:focus {
 .site-header { position: relative; z-index: 2; background: var(--white); border-bottom: 1px solid var(--line); }
 .site-header__inner { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .site-header__actions { display: flex; align-items: center; gap: 20px; }
-.brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; }
-.brand__mark { display: block; width: 54px; height: 54px; object-fit: contain; flex: 0 0 auto; }
-.brand__text { display: grid; line-height: 1.45; }
-.brand__name { color: var(--ink); font-size: 19px; font-weight: 700; }
-.brand__tagline { color: var(--muted); font-size: 12px; }
+.brand { display: inline-flex; align-items: center; text-decoration: none; }
+.brand__logo { display: block; width: auto; height: 76px; object-fit: contain; flex: 0 0 auto; }
 .site-nav { display: flex; align-items: center; gap: 26px; color: var(--ink-soft); font-size: 13.5px; font-weight: 600; }
 .site-nav a { text-decoration: none; }
 .site-nav a:hover, .site-footer__links a:hover { color: var(--green); }
@@ -757,10 +754,7 @@ main[tabindex="-1"]:focus {
   .roadmap-summary-box__rules { grid-template-columns: 1fr; }
   .site-header__inner { min-height: 68px; gap: 10px; }
   .site-header__actions { gap: 10px; }
-  .brand { gap: 8px; }
-  .brand__mark { width: 44px; height: 44px; }
-  .brand__name { font-size: 16px; }
-  .brand__tagline { font-size: 11px; }
+  .brand__logo { height: 64px; }
   .site-nav { gap: 14px; font-size: 12.5px; }
   .theme-toggle { width: 32px; height: 32px; flex-basis: 32px; border-radius: 6px; }
   .theme-toggle svg { width: 16px; height: 16px; }
@@ -809,7 +803,7 @@ main[tabindex="-1"]:focus {
   .site-nav__articles { display: none; }
   .theme-toggle { width: 30px; height: 30px; flex-basis: 30px; }
   .theme-toggle svg { width: 15px; height: 15px; }
-  .brand__tagline { display: none; }
+  .brand__logo { height: 56px; }
   .hero__inner { gap: 14px; padding-block: 20px; }
   .hero__copy .eyebrow { margin-bottom: 9px; }
   .hero h1 { font-size: 25px; }
@@ -901,14 +895,6 @@ main[tabindex="-1"]:focus {
 [data-theme="dark"] .site-header {
   background: #132221;
   border-bottom-color: var(--line);
-}
-
-[data-theme="dark"] .brand__name {
-  color: #f0fdf9;
-}
-
-[data-theme="dark"] .brand__tagline {
-  color: var(--muted);
 }
 
 [data-theme="dark"] .site-nav {

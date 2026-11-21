@@ -1,11 +1,11 @@
 <header class="site-header">
   <div class="wrap site-header__inner">
     <a class="brand" href="{{ ('/en/' if language == 'en' else '/') | url }}" aria-label="{{ 'Nidhi Pezhai home' if language == 'en' else 'நிதிப்பேழை முகப்பு' }}">
-      <img class="brand__mark" src="{{ '/assets/images/nidhipezhai-logo.svg' | url }}" alt="">
-      <span class="brand__text">
-        <span class="brand__name" lang="{{ 'en' if language == 'en' else 'ta' }}">{{ site.englishTitle if language == 'en' else site.title }}</span>
-        <span class="brand__tagline">{{ site.englishTagline if language == 'en' else site.tagline }}</span>
-      </span>
+      <img
+        class="brand__logo"
+        src="{{ ('/assets/images/nidhipezhai-en-logo.png' if language == 'en' else '/assets/images/nidhipezhai-ta-logo.png') | url }}"
+        alt="{{ 'Nidhipezhai — Knowledge chest for your financial wellbeing' if language == 'en' else 'நிதிப்பேழை — உங்கள் நிதி நலம் காக்கும் நிதி அறிவுப் பெட்டகம்' }}"
+      >
     </a>
     <div class="site-header__actions">
       {% if language == 'en' %}
