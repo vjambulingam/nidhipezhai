@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1140" height="620" viewBox="0 0 1140 620" role="img" aria-labelledby="estate-tax-title estate-tax-desc">
-  <title id="estate-tax-title">அமெரிக்க எஸ்டேட் வரி (US Estate Tax) ஒப்பீடு &amp; $60,000 மறைமுக ஆபத்து</title>
-  <desc id="estate-tax-desc">US Estate Tax comparison between US Citizens ($13.6M exemption) vs Indian Non-Resident Aliens ($60K exemption &amp; 40% tax) and the Irish UCITS ETF solution.</desc>
+  <title id="estate-tax-title">அமெரிக்க எஸ்டேட் வரி மற்றும் $60,000 Form 706-NA filing threshold</title>
+  <desc id="estate-tax-desc">US estate-tax filing rules for nonresident noncitizens with more than $60,000 of US-situated assets.</desc>
 
   <defs>
     <style>
@@ -97,7 +97,7 @@
   <line x1="44" y1="36" x2="44" y2="44" stroke="#fef08a" stroke-width="2" stroke-linecap="round"/>
   <circle cx="44" cy="48" r="1" fill="#fef08a"/>
 
-  <text x="78" y="35" class="header-tamil">அமெரிக்க எஸ்டேட் வரி (US Estate Tax) ஒப்பீடு &amp; $60,000 மறைமுக ஆபத்து</text>
+  <text x="78" y="35" class="header-tamil">அமெரிக்க எஸ்டேட் வரி &amp; $60,000 Form 706-NA filing threshold</text>
   <text x="78" y="56" class="header-sub">அமெரிக்கக் குடிமக்கள் vs இந்திய முதலீட்டாளர்கள் (NRAs) வரிவிலக்கு ஒப்பீடு மற்றும் அயர்லாந்து UCITS ETF தீர்வு</text>
 
   <!-- ================= 2 CONTRASTING COMPARISON CARDS ================= -->
@@ -145,7 +145,7 @@
 
     <!-- Badge -->
     <rect x="18" y="14" width="240" height="22" rx="11" fill="#fee2e2" stroke="#fca5a5" stroke-width="1"/>
-    <text x="138" y="29" class="card-badge" fill="#b91c1c">⚠️ தீவிர ஆபத்து: வெறும் $60,000 உச்சவரம்பு</text>
+    <text x="138" y="29" class="card-badge" fill="#b91c1c">⚠️ $60,000: பொதுவான Form 706-NA filing threshold</text>
 
     <!-- Title -->
     <text x="18" y="58" class="card-title" fill="#991b1b">இந்திய முதலீட்டாளர்கள் (Non-Resident Aliens - NRA)</text>
@@ -153,8 +153,8 @@
     <!-- Stat Highlight Box -->
     <g transform="translate(18, 68)">
       <rect width="494" height="50" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
-      <text x="16" y="24" class="stat-highlight" fill="#b91c1c">வெறும் $60,000 மட்டுமே! <tspan font-family="'Noto Sans Tamil', sans-serif" font-size="13" font-weight="600">(சுமார் ₹50 லட்சம்)</tspan></text>
-      <text x="16" y="41" class="stat-sub" fill="#991b1b">$60,000-க்கு மேற்பட்ட கூடுதல் தொகைக்கு 18% முதல் 40% வரை எஸ்டேட் வரி!</text>
+      <text x="16" y="24" class="stat-highlight" fill="#b91c1c">US-situated assets $60,000-ஐத் தாண்டினால்</text>
+      <text x="16" y="41" class="stat-sub" fill="#991b1b">Executor பொதுவாக Form 706-NA தாக்கல் செய்ய வேண்டும்; இது தானியங்கி 40% வரி அல்ல.</text>
     </g>
 
     <!-- Divider -->
@@ -165,10 +165,10 @@
     <text x="36" y="149" class="bullet-text">நேரடி US பங்குகள் &amp; அமெரிக்க ETFs (VOO, SPY) வைத்திருப்போருக்குப் பொருந்தும்.</text>
 
     <circle cx="26" cy="170" r="3" fill="#dc2626"/>
-    <text x="36" y="173" class="bullet-text">முதலீட்டாளர் இறந்தால், $60K-க்கு மேற்பட்ட சொத்தில் <tspan font-weight="700" fill="#b91c1c">40% வரை IRS வரியாகப் பறிக்கும்!</tspan></text>
+    <text x="36" y="173" class="bullet-text">செலுத்த வேண்டிய வரி deductions, credits, treaty மற்றும் சொத்தின் தன்மையைப் பொறுத்தது.</text>
 
     <circle cx="26" cy="194" r="3" fill="#dc2626"/>
-    <text x="36" y="197" class="bullet-text">எடுத்துக்காட்டு: $2,00,000 சொத்தில் சுமார் <tspan font-weight="700" fill="#b91c1c">$56,000 (~₹47 லட்சம்) வரியாகப் பறிபோகும்!</tspan></text>
+    <text x="36" y="197" class="bullet-text">தனிப்பட்ட estate-tax ஆலோசனை பெறவும்; $60K-ஐ tax bill எனக் கருத வேண்டாம்.</text>
 
     <circle cx="26" cy="218" r="3" fill="#dc2626"/>
     <text x="36" y="221" class="bullet-text">குடும்ப வாரிசுகள் IRS வரிச் சான்றிதழ் பெறும் வரை சொத்துகளைத் தொட முடியாது.</text>

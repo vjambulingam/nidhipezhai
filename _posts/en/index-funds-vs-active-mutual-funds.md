@@ -44,8 +44,8 @@ This guide explores the hidden compounding impact of expense ratios (the ₹50L+
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 24px 0;">
   <div style="background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #0D7377; border-radius: 10px; padding: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
     <div style="font-size: 12px; font-weight: 700; color: #0D7377; text-transform: uppercase; margin-bottom: 4px;">SPIVA India Reality</div>
-    <div style="font-size: 20px; font-weight: 800; color: #0f172a;">75% – 85% Underperformance</div>
-    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">Over 5 to 10-year horizons, <strong>75% to over 85%</strong> of Indian active large-cap mutual funds fail to beat their benchmark index (Nifty 50 TRI)!</div>
+    <div style="font-size: 20px; font-weight: 800; color: #0f172a;">76.3% over ten years</div>
+    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">Share of Indian active large-cap funds that trailed the S&P India LargeMidCap over the decade ending December 2025.</div>
   </div>
 
   <div style="background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #dc2626; border-radius: 10px; padding: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
@@ -122,20 +122,25 @@ Before deploying capital into mutual funds, you must distinguish between two fun
 <h2 id="spiva-reality">2. The SPIVA India Report: The Harsh Reality of Large-Cap Active Funds</h2>
 
 <div style="background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 16px; border-radius: 0 8px 8px 0; margin: 16px 0; font-size: 14px; color: #991b1b;">
-  📌 <strong>SPIVA Scorecard Fact:</strong> Over rolling 5 to 10-year windows, <strong>over 80%</strong> of Indian active large-cap mutual funds fail to beat their benchmark index!
+SPIVA compares funds within each category against a common benchmark.
 </div>
 
 Many investors raise a seemingly logical question: *"Even if an active fund charges 1.5% more in fees, isn't it worthwhile if a skilled fund manager delivers 3%–4% higher returns than an index?"*
 
 Theoretically, yes. But **what does empirical evidence tell us about the Indian market?**
 
-To answer this objectively, S&P Dow Jones Indices publishes the semiannual **SPIVA (S&P Indices Versus Active) India Scorecard**, rigorously comparing active mutual funds against their official benchmark indices across 1, 3, 5, and 10-year periods.
+The scorecard measures historical fund returns over periods ending on the same date.
 
 ### SPIVA India Scorecard (Large-Cap Equity Funds):
 
-<img src="../../../assets/images/spiva-india-scorecard-largecap-en.svg" alt="SPIVA India Scorecard - Active Large Cap Funds Underperformance" width="1200" height="580" style="display:block;max-width:100%;height:auto;margin:20px 0;border-radius:12px">
+| Year-end 2025 • S&P India LargeMidCap | Funds underperforming |
+| --- | --- |
+| 1 year | 75% |
+| 3 years | 74.2% |
+| 5 years | 84.4% |
+| 10 years | 76.3% |
 
-> **The Empirical Reality:** Over long-term investment horizons (5 to 10 years), **between 75% and 85%+ of active large-cap funds underperform their benchmark index!** Investors pay premium fees for alpha, yet end up with returns below the simple market average that a low-cost index fund effortlessly delivers.
+The five-year and ten-year figures cover different holding periods. [SPIVA India Year-End 2025](https://www.spglobal.com/spdji/en/spiva/article/spiva-india-year-end-2025/)
 
 <details style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px 18px; margin: 18px 0;">
 <summary style="font-weight: 700; color: #0D7377; cursor: pointer; font-size: 14.5px;">
@@ -199,7 +204,7 @@ This is one of the most deceptive cognitive biases in personal finance. **Just a
    - You surrender **1.7 times your entire principal** to intermediaries and fund houses in administrative fees.
 2. **Even Active Direct Plans Surrender ₹38.95 Lakh!**
    - Even if you invest directly without agents, the 1.35% active management fee consumes nearly **₹39 Lakh** of your terminal wealth.
-   - For an active fund manager to make up this ₹39 Lakh gap, they must outperform the benchmark by at least 1.5% every single year for 25 consecutive years—a feat that 80%+ of fund managers fail to achieve according to SPIVA.
+Closing the illustrated gap would require higher returns before costs.
 </details>
 
 <div style="text-align: right; margin: 16px 0 24px 0;">
@@ -213,7 +218,7 @@ This is one of the most deceptive cognitive biases in personal finance. **Just a
 <h2 id="tracking-error">4. Tracking Difference and Tracking Error: How to Evaluate Index Funds</h2>
 
 <div style="background: #f0fdfa; border-left: 4px solid #0D7377; padding: 12px 16px; border-radius: 0 8px 8px 0; margin: 16px 0; font-size: 14px; color: #134e4a;">
-  📌 <strong>Selection Rule:</strong> Do not look at TER alone; prioritize index funds with a 3-year <strong>low Tracking Difference (within -0.20%) and low Tracking Error (&lt;0.05%)</strong>, backed by an AUM exceeding ₹1,000 Crore.
+For funds tracking the same index, two optional screens are AUM above ₹1,000 crore and annualised tracking error below 0.05%.
 </div>
 
 Once convinced of the benefits of passive investing, some investors make a common mistake: *"All index funds buy the Nifty 50, so any fund will do."*
@@ -229,7 +234,7 @@ In practice, execution efficiency matters. Two technical metrics distinguish top
 
 ### 2. Tracking Error:
 - The annualized standard deviation of the daily return differences between the fund and the benchmark.
-- A low Tracking Error (0.05% or lower) indicates that the fund manager replicates daily index movements consistently without operational lags.
+The 0.05% screen favours funds whose daily return gaps varied little. Compare annualised figures over the same period and check the average shortfall separately.
 
 <details style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px 18px; margin: 16px 0;">
 <summary style="font-weight: 700; color: #0D7377; cursor: pointer; font-size: 14.5px;">
@@ -250,7 +255,7 @@ In practice, execution efficiency matters. Two technical metrics distinguish top
 </div>
 </details>
 
-> **Investor Takeaway:** When selecting an index fund, look for schemes with a **consistently low Tracking Difference and low Tracking Error over 3 years**, alongside a sizable AUM (ideally above ₹1,000 Crore) to ensure low transaction impact costs.
+₹1,000 crore is a rough scale preference. A larger fund can spread fixed costs across more assets. Check actual costs and tracking results even for funds above the threshold.
 
 <div style="text-align: right; margin: 16px 0 24px 0;">
   <a href="#quick-jump" style="font-size: 13px; font-weight: 600; color: #0D7377; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 6px; background: #f0fdfa; border: 1px solid #ccfbf1;">
@@ -341,7 +346,7 @@ A balanced approach does not require abandoning active funds entirely. In financ
     <div style="font-size: 13.5px; font-weight: 600; color: #1e293b; margin-bottom: 10px;">"Active managers protect your downside during major market crashes!"</div>
     <div style="border-top: 1px dashed #cbd5e1; padding-top: 10px;">
       <span style="font-size: 12px; font-weight: 700; color: #059669;">✓ Reality:</span>
-      <p style="font-size: 13px; color: #475569; margin: 4px 0 0 0; line-height: 1.5;">SEBI regulations require equity mutual funds to remain at least 80%+ invested in equities. During the 2008 and 2020 crashes, over 95% of active funds fell in tandem with the index.</p>
+      <p style="font-size: 13px; color: #475569; margin: 4px 0 0 0; line-height: 1.5;">SEBI sets minimum allocations by category. Large-cap funds must invest at least 80% of total assets in large-cap equities and related instruments. Mid-cap funds must invest at least 65% in their corresponding segment. <a href="https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774024028162.pdf">SEBI</a></p>
     </div>
   </div>
 
@@ -350,7 +355,7 @@ A balanced approach does not require abandoning active funds entirely. In financ
     <div style="font-size: 13.5px; font-weight: 600; color: #1e293b; margin-bottom: 10px;">"Index funds only give average returns; I will pick top-performing funds!"</div>
     <div style="border-top: 1px dashed #cbd5e1; padding-top: 10px;">
       <span style="font-size: 12px; font-weight: 700; color: #059669;">✓ Reality:</span>
-      <p style="font-size: 13px; color: #475569; margin: 4px 0 0 0; line-height: 1.5;">Market return is not "mediocre." SPIVA data demonstrates that over 80% of active funds fail to even match the market average after deducting fees.</p>
+      <p style="font-size: 13px; color: #475569; margin: 4px 0 0 0; line-height: 1.5;">Over ten years, 76.3% of Indian active large-cap funds trailed the scorecard benchmark.</p>
     </div>
   </div>
 

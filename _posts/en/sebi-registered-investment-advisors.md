@@ -54,7 +54,7 @@ To protect investor interests and prevent excessive billing, SEBI permits only t
 
 ## 4. Regulatory Fee Caps Set by SEBI
 
-To safeguard investors against inflated advisory fees, SEBI has mandated strict statutory caps for each fee mode:
+These annual ceilings apply per client family for advice on securities regulated by SEBI. Statutory charges are extra. Accredited investors and non-individual clients can agree fees with their adviser outside these ceilings. [SEBI’s 2026 master circular](https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1770375291405.pdf)
 
 | Fee Mode | SEBI Maximum Cap | Description |
 | :--- | :--- | :--- |
@@ -63,8 +63,9 @@ To safeguard investors against inflated advisory fees, SEBI has mandated strict 
 
 ### Additional Key Regulatory Requirements:
 
-* **Advance Fee Limit:** An advisor may collect advisory fees in advance for a maximum of **two quarters (6 months)** only. Collecting fees beyond 6 months upfront is strictly illegal.
-* **Definition of "Client Family":** The client family includes the individual, their spouse, parents, and dependent children. The regulatory fee cap applies to the entire family collectively across all services.
+* **Advance fees.** With the client’s agreement, the adviser may collect up to one year’s advisory fees in advance.
+* **Changing fee mode.** The adviser can switch modes at any time with the client’s consent. In a switch year, the annual ceiling per family is the higher of ₹1.51 lakh and 2.5% of AUA.
+* **Client family.** The adviser applies one ceiling across covered services for the individual, dependent spouse, dependent children and dependent parents together.
 * **Written Client Agreement:** Before providing advice or charging any fees, the RIA must execute a formal, written agreement with the client specifying terms of service, scope, and agreed fees.
 
 ---
@@ -93,7 +94,7 @@ In this model, the advisor charges an agreed percentage of the total portfolio v
 In this model, the fee is entirely independent of your portfolio size. The advisor charges a flat, pre-agreed fee based on the scope of work, complexity of the financial plan, and professional time invested.
 
 #### Pros:
-* **Substantial Savings for Large Portfolios:** Whether your portfolio is ₹50 lakh or ₹5 crore, you pay the same negotiated flat fee (subject to the ₹1.51 lakh statutory cap). Your advisory costs do not inflate as your wealth grows.
+* **Substantial Savings for Large Portfolios:** Whether your portfolio is ₹50 lakh or ₹5 crore, you pay the same negotiated flat fee. Your advisory costs do not inflate as your wealth grows.
 * **Completely Unbiased Advice:** Because fees do not depend on how much capital stays invested, the advisor has zero conflict of interest when advising you to pay off debt, buy a home, or build an emergency cash reserve.
 * **Predictable Outlay:** You know the exact financial planning cost upfront each year, making budgeting simple.
 

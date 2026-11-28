@@ -3,7 +3,7 @@ language: ta
 title: "ஆனுவிட்டி (Annuity) ஓய்வூதியத் திட்டங்கள்: வகைகள், NPS விதிகள், சிறந்த நிறுவனங்கள் மற்றும் மாற்றுகள்"
 description: "ஆனுவிட்டி (தவணை ஓய்வூதியம்) என்றால் என்ன, அதன் முக்கிய வகைகள், எப்போது வாங்க வேண்டும், யாருக்கு ஏற்றது, NPS கட்டாய விதிகள், முன்னணி நிறுவனங்கள் மற்றும் சிறந்த மாற்றுத் திட்டங்கள் பற்றிய விரிவான தமிழ் வழிகாட்டி."
 date: 2026-11-05
-lastModified: 2026-11-05
+lastModified: 2026-11-28
 ogImage: "/assets/images/annuity-plans-banner.jpg"
 topics:
   - ஓய்வூதியம்
@@ -32,7 +32,7 @@ keywords:
 
 அரசு ஊழியர்களுக்கு முன்பு இருந்த பழைய ஓய்வூதியத் திட்டம் (Old Pension Scheme - OPS) போல உத்தரவாதமான மாதாந்திர வருமானம் இல்லாத தனியார் துறை ஊழியர்கள், தகவல் தொழில்நுட்பப் பணியாளர்கள் மற்றும் சுயதொழில் செய்வோருக்கு இந்த வாழ்நாள் நிதிப் பாதுகாப்பை உறுதி செய்ய உருவாக்கப்பட்ட மிக முக்கியமான நிதிப் பாதுகாப்பு ஏற்பாடே **ஆனுவிட்டி (Annuity)** அல்லது **தவணை ஓய்வூதியம்** ஆகும்.
 
-மேலும், மத்திய அரசின் **தேசிய ஓய்வூதியத் திட்டத்தில் (NPS)** இணையும் ஒவ்வொருவரும் தனது 60 வயதில் ஓய்வு பெறும்போது, தனது சேமிப்பில் குறிப்பிட்ட பகுதியை ஆனுவிட்டியாக மாற்றுவது சட்டப்பூர்வமாகக் கட்டாயமாக்கப்பட்டுள்ளது.
+மேலும், மத்திய அரசின் **தேசிய ஓய்வூதியத் திட்டத்தில் (NPS)** வெளியேறும் போது ஆனுவிட்டி மற்றும் withdrawal விதிகள் subscriber category, exit வகை மற்றும் corpus band அடிப்படையில் மாறுகின்றன; அனைவருக்கும் ஒரே 40% விதி இல்லை.
 
 ---
 
@@ -114,13 +114,13 @@ keywords:
 <details open style="margin-bottom: 14px; border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #ffffff;">
 <summary style="padding: 14px 18px; cursor: pointer; font-weight: 700; color: #0f766e; background: #f0fdfa; border-bottom: 1px solid #cbd5e1; display: flex; justify-content: space-between; align-items: center;">
   <span>2. அசல் திரும்பக் கிடைக்கும் ஆயுள் ஓய்வூதியம் (Life Annuity with Return of Purchase Price - ROP)</span>
-  <span style="font-size: 11px; padding: 3px 9px; border-radius: 9999px; background: #d1fae5; color: #065f46; font-weight: 600; white-space: nowrap;">80% மக்களின் தேர்வு (~6.5%)</span>
+  <span style="font-size: 11px; padding: 3px 9px; border-radius: 9999px; background: #d1fae5; color: #065f46; font-weight: 600; white-space: nowrap;">அசல் தொகை வாரிசுகளுக்குத் திரும்பும்</span>
 </summary>
 <div style="padding: 16px 20px;">
 
 * **எவ்வாறு செயல்படுகிறது:** முதலீட்டாளர் உயிருடன் வாழும் வரை மாதந்தோறும் ஓய்வூதியம் வழங்கப்படும். எளிய ஓய்வூதியத்தை விட இதன் விகிதம் 1% முதல் 2% வரை குறைவாக இருக்கும் (உதாரணமாக ₹10 லட்சத்திற்கு ஆண்டுக்கு சுமார் ₹63,000 - ₹68,000).
 * **மறைவுக்குப் பின்:** முதலீட்டாளர் காலமான பிறகு, பாலிசிக்காக ஆரம்பத்தில் செலுத்திய அசல் தொகை 100% முழுமையாக அவரது நாமினிக்கு (குடும்பத்திற்கு) வரிவிலக்குடன் திருப்பித் தரப்படும்.
-* **ஏன் பிரபலமானது:** குடும்பத்திற்கு அசல் தொகை பாதுகாப்பாகச் சென்று சேரும் என்ற நிம்மதியைத் தருவதால், இந்தியாவில் ஆனுவிட்டி வாங்குபவர்களில் 80%-க்கும் அதிகமானோர் தேர்ந்தெடுக்கும் முதன்மைத் திட்டம் இதுவே.
+* **ஏன் பரிசீலிக்கப்படுகிறது:** குடும்பத்திற்கு அசல் தொகை திரும்பச் செல்ல வேண்டும் என்று விரும்புபவர்கள் இந்த விருப்பத்தைப் பரிசீலிக்கலாம். இந்திய வாங்குபவர்களில் எத்தனை சதவிகிதம் இந்த option-ஐத் தேர்வு செய்கிறார்கள் என்பதற்கான நம்பகமான, தேதியிட்ட அதிகாரப்பூர்வ industry-wide தரவு இங்கு கூறப்படவில்லை.
 
 </div>
 </details>
@@ -234,18 +234,44 @@ keywords:
 
 இந்திய ஓய்வூதிய நிதி ஒழுங்குமுறை மற்றும் மேம்பாட்டு ஆணையம் (PFRDA) தேசிய ஓய்வூதியத் திட்டத்தில் ஆனுவிட்டி வாங்குவது தொடர்பாகத் தெளிவான விதிமுறைகளை வகுத்துள்ளது:
 
-<img src="/assets/images/nps-exit-annuity-rules-flow.svg" alt="NPS ஓய்வுக்கால விதிமுறைகள் மற்றும் ஆனுவிட்டி சட்டங்கள் (NPS Exit &amp; Annuity Rules Flowchart)" width="1200" height="840" style="display:block;max-width:100%;height:auto;border-radius:12px;margin:20px 0;">
+கீழே உள்ள அட்டவணை **16 டிசம்பர் 2025 அன்று கடைசியாகத் திருத்தப்பட்ட PFRDA Exit Regulations, Schedule I**-ஐச் சுருக்குகிறது. “Lump sum” என்பதில் ஒரே தவணை, systematic lump-sum withdrawal, systematic unit redemption அல்லது அங்கீகரிக்கப்பட்ட பிற option அடங்கலாம். நடுத்தர corpus band-ல் “balance via SUR/annuity” என்பது Schedule I வழங்கும் மாற்று வழிகளின் சுருக்கம். [அதிகாரப்பூர்வ PFRDA/NPS Trust விதிமுறைகள்—Schedule I](https://npstrust.org.in/sites/default/files/act-and-regulations-documents/exits-and-withdrawals-under-the-national-pension-system-regulations-2015-last-amended-on-16-december-2025.pdf).
+
+| சந்தாதாரர் வகை | Exit வகை | Exit நேர corpus | Withdrawal / பயன்பாட்டு விதி | குறைந்தபட்ச ஆனுவிட்டி |
+| :--- | :--- | :--- | :--- | :--- |
+| **Government sector** | Retirement / தகுதியான discharge | ≤ ₹8 லட்சம் | 100% withdrawal விருப்பம்; அல்லது 60% வரை withdrawal | 0% (100% option) அல்லது குறைந்தது 40% |
+| **Government sector** | Retirement / தகுதியான discharge | > ₹8 லட்சம்–≤ ₹12 லட்சம் | ₹6 லட்சம் வரை withdrawal; balance-ஐ குறைந்தது 6 ஆண்டு SUR / annuity / approved option; அல்லது 60%/40% | தேர்ந்தெடுத்த பாதையைப் பொறுத்து |
+| **Government sector** | Retirement / தகுதியான discharge | > ₹12 லட்சம் | 60% வரை withdrawal | குறைந்தது 40% |
+| **Government sector** | Resignation / removal / premature closure | ≤ ₹5 லட்சம் | 100% withdrawal விருப்பம்; அல்லது 20% வரை withdrawal | 0% (100% option) அல்லது குறைந்தது 80% |
+| **Government sector** | Resignation / removal / premature closure | > ₹5 லட்சம் | 20% வரை withdrawal | குறைந்தது 80% |
+| **Government sector** | Death | ≤ ₹8 லட்சம் | nominee/heir-க்கு 100% withdrawal விருப்பம்; அல்லது 20% வரை withdrawal | 0% (100% option) அல்லது குறைந்தது 80% |
+| **Government sector** | Death | > ₹8 லட்சம்–≤ ₹12 லட்சம் | ₹6 லட்சம் வரை withdrawal; balance SUR / annuity; அல்லது 20%/80% | தேர்ந்தெடுத்த பாதையைப் பொறுத்து |
+| **Government sector** | Death | > ₹12 லட்சம் | 20% வரை withdrawal | குறைந்தது 80% |
+| **Non-government sector** | ≥15 ஆண்டு subscription / age 60 / superannuation / physical incapacitation | ≤ ₹8 லட்சம் | 100% withdrawal விருப்பம்; அல்லது 80% வரை withdrawal | 0% (100% option) அல்லது குறைந்தது 20% |
+| **Non-government sector** | அதே normal exit | > ₹8 லட்சம்–≤ ₹12 லட்சம் | ₹6 லட்சம் வரை withdrawal; balance SUR / annuity; அல்லது 80%/20% | தேர்ந்தெடுத்த பாதையைப் பொறுத்து |
+| **Non-government sector** | அதே normal exit | > ₹12 லட்சம் | 80% வரை withdrawal | குறைந்தது 20% |
+| **Non-government sector** | Voluntary / premature exit | ≤ ₹5 லட்சம் | 100% withdrawal விருப்பம்; அல்லது 20% வரை withdrawal | 0% (100% option) அல்லது குறைந்தது 80% |
+| **Non-government sector** | Voluntary / premature exit | > ₹5 லட்சம் | 20% வரை withdrawal | குறைந்தது 80% |
+| **Non-government sector** | Death | எந்த corpus-மும் | nominee/heir விருப்பப்படி 100% வரை withdrawal அல்லது 100% வரை annuity | கட்டாய minimum இல்லை |
+| **Age 60+ல் NPS சேர்ந்தவர்** | Exit | ≤ ₹12 லட்சம் | 100% withdrawal விருப்பம்; அல்லது 80% வரை withdrawal | 0% (100% option) அல்லது குறைந்தது 20% |
+| **Age 60+ல் NPS சேர்ந்தவர்** | Exit | > ₹12 லட்சம் | 80% வரை withdrawal | குறைந்தது 20% |
+| **NPS-Lite / Swavalamban** | Age 60 exit | ≤ ₹2 லட்சம் | 100% withdrawal விருப்பம்; அல்லது 60% வரை withdrawal | 0% (100% option) அல்லது குறைந்தது 40% |
+| **NPS-Lite / Swavalamban** | Age 60 exit | > ₹2 லட்சம் | 60% வரை withdrawal | குறைந்தது 40% |
+| **NPS-Lite / Swavalamban** | Age 60க்கு முன் exit | ≤ ₹2 லட்சம் | 100% withdrawal விருப்பம்; அல்லது 20% வரை withdrawal | 0% (100% option) அல்லது குறைந்தது 80% |
+| **NPS-Lite / Swavalamban** | Age 60க்கு முன் exit | > ₹2 லட்சம் | 20% வரை withdrawal | குறைந்தது 80% |
+| **NPS-Lite / Swavalamban** | Death | எந்த corpus-மும் | 100% வரை withdrawal அல்லது annuity | கட்டாய minimum இல்லை |
+
+> **Withdrawal eligibility ≠ tax exemption:** Schedule I ஒரு தொகையை withdrawal செய்ய அனுமதிப்பது மட்டும் அந்த முழுத் தொகையையும் வரிவிலக்காக மாற்றாது. தற்போதைய Income-tax Act Section 10(12A) படி, account closure/opt-out-ல் செலுத்தப்படும் மொத்தத் தொகையின் **60% வரை** மட்டுமே exemption வழங்கப்படுகிறது. ஆகவே ₹8 லட்சம் வரை 100% withdrawal செய்யும் regulatory option இருந்தாலும், “100% tax-free” என்று தானாகக் கருதக்கூடாது. ஆனுவிட்டி வாங்க ஒதுக்கப்படும் தொகை அப்போது subscriber-க்கு cash withdrawal அல்ல; பின்னர் கிடைக்கும் annuity pension வழக்கமாக slab rate-ல் taxable. [Income Tax Department—NPS Section 10(12A)/(12B) summary](https://wmstatic-prd.incometaxindia.gov.in/documents/20117/42998/Employees-Benefits-allowable_2026-05-22_04-58-13_7dd215_en.pdf/bc61bae9-7c2c-2c12-e8c9-75ee0f29c05c?download=true&t=1779475504309&version=2.0).
 
 <details open style="margin-bottom: 14px; border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #ffffff;">
 <summary style="padding: 14px 18px; cursor: pointer; font-weight: 700; color: #047857; background: #f0fdfa; border-bottom: 1px solid #cbd5e1; display: flex; justify-content: space-between; align-items: center;">
   <span>1. 60 வயதில் வழக்கமான பணி ஓய்வு (Superannuation / Exit at 60 or above)</span>
-  <span style="font-size: 11px; padding: 3px 9px; border-radius: 9999px; background: #d1fae5; color: #065f46; font-weight: 600; white-space: nowrap;">40% கட்டாயம்</span>
+  <span style="font-size: 11px; padding: 3px 9px; border-radius: 9999px; background: #d1fae5; color: #065f46; font-weight: 600; white-space: nowrap;">வகை &amp; corpus அடிப்படையில் மாறும்</span>
 </summary>
 <div style="padding: 16px 20px;">
 
-* **குறைந்தபட்சம் 40% ஆனுவிட்டி கட்டாயம்:** 60 வயதை எட்டும்போது, உங்கள் NPS கணக்கில் உள்ள மொத்தக் கூட்டுத் தொகையில் (Accumulated Corpus) குறைந்தபட்சம் **40% தொகையைக் கொண்டு** PFRDA அங்கீகரித்த காப்பீட்டு நிறுவனத்திடமிருந்து ஆனுவிட்டி பாலிசி வாங்குவது கட்டாயமாகும்.
-* **60% வரை மொத்தத் தொகை (Lump sum):** மீதமுள்ள 60% தொகையை நீங்கள் மொத்தமாகத் திரும்பப் பெற்றுக்கொள்ளலாம். இந்த 60% தொகைக்கு வருமான வரிச் சட்டம் பிரிவு 10(12A)-ன் கீழ் **முழுமையான 100% வரிவிலக்கு** உண்டு.
-* **முக்கிய விதிவிலக்கு (Small Corpus Exemption):** ஓய்வுபெறும் நாளில் உங்கள் NPS கணக்கின் மொத்த மதிப்பு **₹5,00,000 (₹5 லட்சம்) அல்லது அதற்கும் குறைவாக** இருந்தால், நீங்கள் ஆனுவிட்டி வாங்க வேண்டிய அவசியமில்லை. முழு 100% தொகையையும் மொத்தமாக வரியின்றி எடுத்துக்கொள்ள அனுமதி உண்டு!
+* **Government normal exit:** ₹8 லட்சம் வரை 100% withdrawal option உள்ளது; ₹8–12 லட்ச band-க்கு ₹6 லட்சம் வரை withdrawal மற்றும் balance SUR/annuity option; ₹12 லட்சத்திற்கு மேல் குறைந்தது 40% annuity.
+* **Qualifying non-government normal exit:** ₹8 லட்சம் வரை 100% withdrawal option உள்ளது; ₹8–12 லட்ச band-க்கு Schedule I மாற்றுகள்; ₹12 லட்சத்திற்கு மேல் குறைந்தது **20% annuity**, 80% வரை withdrawal.
+* முழு withdrawal அனுமதி என்பது முழு tax exemption அல்ல; வரி விதியை Section 10(12A) கீழ் தனியாகச் சரிபார்க்க வேண்டும்.
 
 </div>
 </details>
@@ -257,10 +283,8 @@ keywords:
 </summary>
 <div style="padding: 16px 20px;">
 
-* ஒரு சந்தாதாரர் குறைந்தபட்சம் 5 ஆண்டுகள் NPS-ல் இருந்துவிட்டு, 60 வயதுக்கு முன்பாகவே விருப்ப ஓய்வு பெற்று முழுமையாக வெளியேற விரும்பினால்:
-  * மொத்தக் கார்பஸில் **குறைந்தபட்சம் 80% தொகையைக் கொண்டு ஆனுவிட்டி வாங்குவது கட்டாயம்**.
-  * வெறும் **20% தொகையை மட்டுமே** மொத்தமாக (Lump sum) எடுக்க முடியும்.
-* **விதிவிலக்கு:** முன்கூட்டியே வெளியேறும் போது மொத்தக் கார்பஸ் தொகை **₹2,50,000 (₹2.5 லட்சம்) அல்லது அதற்கும் குறைவாக** இருந்தால் மட்டுமே முழுத் தொகையையும் மொத்தமாக எடுக்க முடியும்.
+* Premature-exit rule subscriber category-யை பொறுத்தது. Government resignation/removal மற்றும் non-government voluntary exit-ல் **₹5 லட்சம் வரை** 100% withdrawal option உள்ளது; அதற்கு மேல் பொதுவாக 20% வரை withdrawal மற்றும் குறைந்தது 80% annuity.
+* NPS-Lite/Swavalamban-ல் age 60க்கு முன் exit-க்கு small-corpus threshold **₹2 லட்சம்**; இது main government/non-government NPS விதியுடன் குழப்பப்படக்கூடாது.
 
 </div>
 </details>
@@ -272,8 +296,8 @@ keywords:
 </summary>
 <div style="padding: 16px 20px;">
 
-* **அனைத்துக் குடிமக்கள் பிரிவு (All Citizens Model):** சந்தாதாரர் மரணமடைந்தால், அவரது நாமினிக்கு முழுத் தொகையையும் (100%) மொத்தமாகப் பெறும் உரிமை உண்டு; அல்லது விருப்பப்பட்டால் ஆனுவிட்டியாக மாற்றிக்கொள்ளலாம்.
-* **அரசு ஊழியர்கள் பிரிவு (Government Sector):** சந்தாதாரர் பணியில் இருக்கும்போதே மரணமடைந்தால், அரசாங்க விதிமுறைகளின்படி குறைந்தபட்சம் 80% தொகையில் அவரது துணைவியாருக்குக் கட்டாய குடும்ப ஓய்வூதிய ஆனுவிட்டி (Default Annuity) வாங்கப்பட வேண்டும்.
+* **Non-government sector:** death exit-ல் எந்த corpus-க்கும் nominee/legal heir 100% வரை withdrawal அல்லது annuity தேர்வு செய்யலாம்.
+* **Government sector:** death exit-ல் corpus band முக்கியம்—₹8 லட்சம் வரை 100% withdrawal option; ₹8–12 லட்சத்திற்கு Schedule I மாற்றுகள்; ₹12 லட்சத்திற்கு மேல் பொதுவாக 20% வரை withdrawal மற்றும் குறைந்தது 80% annuity.
 
 </div>
 </details>
@@ -285,8 +309,8 @@ keywords:
 </summary>
 <div style="padding: 16px 20px;">
 
-* PFRDA அறிமுகப்படுத்திய **SLW** வசதி என்பது, 60 வயதில் நீங்கள் திரும்பப் பெறக்கூடிய 60% லம்ப்சம் தொகையை ஒரே தவணையாக எடுக்காமல், 75 வயது வரை மாதம் அல்லது காலாண்டு அடிப்படையில் தவணையாகப் பெற்றுக்கொள்ளும் வசதியாகும்.
-* **நினைவில் கொள்க:** இந்த SLW வசதி 60% தொகைக்கு மட்டுமே பொருந்தும்; மீதமுள்ள 40% தொகையைக் கொண்டு ஆனுவிட்டி வாங்குவது மாற்றமில்லாமல் கட்டாயமாகத் தொடர்கிறது.
+* Schedule I பல exit rows-ல் lump sum, systematic lump-sum withdrawal, systematic unit redemption மற்றும் approved options-ஐ அனுமதிக்கிறது. ₹8–12 லட்ச நடுத்தர band-ல் balance corpus-க்கு குறைந்தது ஆறு ஆண்டுகள் systematic unit redemption என்பதும் ஒரு option ஆகலாம்.
+* எல்லோருக்கும் “60% SLW + 40% annuity” என்ற ஒரே formula இல்லை; மேலுள்ள category/exit/corpus row-ஐப் பயன்படுத்த வேண்டும்.
 
 </div>
 </details>
@@ -459,6 +483,8 @@ keywords:
    முதலீட்டாளர் மறைவுக்குப் பிறகு அவரது குடும்பத்தினருக்குத் (நாமினிக்கு) திருப்பித் தரப்படும் அசல் முதலீட்டுத் தொகைக்கு (Return of Purchase Price) வருமான வரிச் சட்டம் பிரிவு 10(10D)-ன் கீழ் பொதுவாக **முழு வரிவிலக்கு** உண்டு.
 3. **மூல வரிப் பிடித்தம் (TDS) மற்றும் Form 15H:**  
    காப்பீட்டு நிறுவனங்கள் ஆண்டு ஓய்வூதியம் குறிப்பிட்ட வரம்பைத் தாண்டினால் TDS பிடித்தம் செய்யும். வரி வரம்பிற்குள் வராத மூத்த குடிமக்கள் ஒவ்வொரு நிதியாண்டின் தொடக்கத்திலும் **Form 15H** சமர்ப்பித்து TDS பிடித்தத்தைத் தவிர்க்கலாம்.
+4. **NPS exit withdrawal-க்கு தனி வரி சோதனை:**
+   PFRDA Schedule I withdrawal செய்ய அனுமதிக்கும் அளவும் Income-tax Act Section 10(12A) வழங்கும் exemption-மும் ஒன்றல்ல. Closure/opt-out payment-ல் மொத்தம் payable தொகையின் 60% வரை மட்டுமே தற்போதைய statutory exemption; 100% withdrawal option இருந்தாலும் முழுவதும் tax-free என்று தானாகக் கருத வேண்டாம்.
 
 </div>
 </details>
@@ -542,12 +568,12 @@ keywords:
 
 <details style="margin-bottom: 14px; border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #ffffff;">
 <summary style="padding: 14px 18px; cursor: pointer; font-weight: 700; color: #0f766e; background: #f0fdfa; border-bottom: 1px solid #cbd5e1; display: flex; justify-content: space-between; align-items: center;">
-  <span>4. NPS ஓய்வூதிய நிதியில் 40%-க்கு மேல் 100% தொகையையும் ஆனுவிட்டியாக வாங்கலாமா?</span>
+  <span>4. NPS கார்பஸில் கட்டாய அளவை விட அதிகமாக ஆனுவிட்டி வாங்கலாமா?</span>
   <span style="font-size: 11px; padding: 3px 9px; border-radius: 9999px; background: #e0f2fe; color: #0369a1; font-weight: 600; white-space: nowrap;">NPS விதி</span>
 </summary>
 <div style="padding: 16px 20px;">
 
-**பதில்:** ஆம், தாராளமாக வாங்கலாம். NPS விதிமுறைகளின்படி குறைந்தபட்சம் 40% ஆனுவிட்டி வாங்குவது மட்டுமே கட்டாயம். உங்களுக்கு உடனடி மொத்தப் பணம் எதுவும் தேவையில்லை, அதிக மாதாந்திர ஓய்வூதியம் மட்டுமே வேண்டும் என்றால் உங்கள் NPS கார்பஸின் 80% அல்லது 100% முழுத் தொகையையும் ஆனுவிட்டியாக மாற்றிக்கொள்ள முழு உரிமை உண்டு.
+**பதில்:** பொருந்தும் subscriber category, exit type மற்றும் corpus band-ஐ முதலில் சரிபார்க்க வேண்டும். Schedule I-ல் அரசு normal exit-க்கு பொதுவாக 40%, தகுதியான non-government normal exit-க்கு 20%, premature/voluntary exit-க்கு பொதுவாக 80% போன்ற வெவ்வேறு குறைந்தபட்சங்கள் உள்ளன; சிறிய corpus-க்கு முழுத் தொகை withdrawal விருப்பங்களும் உள்ளன. கிடைக்கும் approved option-களுக்குள் குறைந்தபட்சத்தை விட அதிகமாக ஆனுவிட்டி தேர்வு செய்யலாம்; ஆனால் “அனைவருக்கும் 40% மட்டுமே” என்ற ஒரே விதி இல்லை.
 
 </div>
 </details>
@@ -578,7 +604,7 @@ keywords:
 
 1. **உங்களுக்கு உண்மையில் ஆனுவிட்டி தேவையா?** ஏற்கெனவே அரசு பென்ஷன் அல்லது வாடகை வருமானம் போதுமான அளவு வருகிறதா என்று பாருங்கள்; அடிப்படை உத்தரவாத வருமானம் குறைவாக உள்ளவர்களுக்கு மட்டுமே ஆனுவிட்டி முதல் முன்னுரிமை.
 2. **எப்போதும் அசல் திரும்பக் கிடைக்கும் திட்டத்தை (ROP) பரிசீலியுங்கள்:** அடுத்த தலைமுறை வாரிசுகளுக்கு அசல் போய்ச் சேர வேண்டும் என்றால் 'Life Annuity with Return of Purchase Price' அல்லது துணைவியாரையும் உள்ளடக்கிய 'Joint Life with ROP' திட்டத்தைத் தேர்வு செய்யுங்கள்.
-3. **NPS விதிவிலக்குகளைச் சரிபாருங்கள்:** உங்கள் NPS கார்பஸ் ₹5 லட்சத்திற்குள் இருந்தால், ஆனுவிட்டி வாங்காமல் 100% தொகையையும் வரியின்றி எடுத்து SCSS போன்ற அதிக வட்டி தரும் திட்டங்களில் முதலீடு செய்யலாம்.
+3. **NPS exit அட்டவணையைச் சரிபாருங்கள்:** subscriber category, normal/premature/death exit மற்றும் corpus band அடிப்படையில் Schedule I விதி மாறும். Withdrawal eligibility-யை tax exemption என்று கருத வேண்டாம்; Section 10(12A) வரம்பைத் தனியாகச் சரிபார்க்கவும்.
 4. **நிறுவனங்களின் வட்டி விகிதங்களை ஒப்பிடுங்கள்:** LIC, SBI Life, HDFC Life போன்ற முன்னணி நிறுவனங்களின் அன்றைய ஆனுவிட்டி விகிதங்களை ஒப்பிட்டுப் பார்த்து, அதிக வருமானம் தரும் நம்பகமான நிறுவனத்தைத் தேர்ந்தெடுங்கள்.
 5. **வரி தாக்கத்தைக் கணக்கிடுங்கள்:** ஆனுவிட்டி ஓய்வூதியம் உங்கள் வருமான வரி வரம்பிற்கு ஏற்ப வரிக்கு உட்பட்டது என்பதை மனதில் வைத்து உங்கள் நிகர மாதாந்திர வரவை (Post-tax Cashflow) திட்டமிடுங்கள்.
 
@@ -596,3 +622,7 @@ keywords:
 * [பணவீக்கக் கணிப்பான் (Inflation Calculator)](../../calculators/inflation-calculator.html) — எதிர்கால விலைவாசி உயர்வை மதிப்பிடுங்கள்.
 * [சேமிப்பு மற்றும் கடன் நிதிப் பொருட்கள்](../savings-and-debt-instruments-india/) — SCSS, PPF, FD பற்றிய விரிவான ஒப்பீடு.
 * [காப்பீட்டு நிதிப் பொருட்கள்](../insurance-products-in-india/) — இந்தியாவில் உள்ள ஆயுள் மற்றும் மருத்துவக் காப்பீடுகளின் வழிகாட்டி.
+
+### அதிகாரப்பூர்வ ஆதாரங்கள்:
+* [PFRDA NPS Exit Regulations—16 டிசம்பர் 2025 வரை திருத்தப்பட்டது; Schedule I](https://npstrust.org.in/sites/default/files/act-and-regulations-documents/exits-and-withdrawals-under-the-national-pension-system-regulations-2015-last-amended-on-16-december-2025.pdf)
+* [Income Tax Department—NPS Section 10(12A)/(12B) exemption summary](https://wmstatic-prd.incometaxindia.gov.in/documents/20117/42998/Employees-Benefits-allowable_2026-05-22_04-58-13_7dd215_en.pdf/bc61bae9-7c2c-2c12-e8c9-75ee0f29c05c?download=true&t=1779475504309&version=2.0)

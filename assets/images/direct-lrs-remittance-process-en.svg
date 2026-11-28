@@ -249,12 +249,12 @@
     <text x="20" y="23" class="tcs-section-title">Tax Collected at Source (TCS) Rules &amp; Remittance Thresholds</text>
     <text x="1060" y="23" text-anchor="end" class="tcs-section-sub">Finance Act Provisions (Thresholds per Financial Year)</text>
 
-    <!-- Sub-card 1: 0% TCS (Up to ₹7 Lakhs) -->
+    <!-- Sub-card 1: 0% TCS (Up to ₹10 Lakhs) -->
     <g transform="translate(18, 46)">
       <rect width="512" height="122" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
       <rect width="512" height="4" rx="2" fill="#16a34a"/>
 
-      <text x="16" y="24" class="tcs-card-title" fill="#166534">Remittances up to ₹7,00,000 / Year</text>
+      <text x="16" y="24" class="tcs-card-title" fill="#166534">Remittances up to ₹10,00,000 / Year</text>
       
       <!-- 0% TCS Badge -->
       <rect x="348" y="9" width="148" height="22" rx="11" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
@@ -272,12 +272,12 @@
       <text x="34" y="103" class="tcs-desc">Zero cash lock-in; ideal for systematic retail investors.</text>
     </g>
 
-    <!-- Sub-card 2: 20% TCS (Above ₹7 Lakhs) -->
+    <!-- Sub-card 2: 20% TCS (Above ₹10 Lakhs) -->
     <g transform="translate(550, 46)">
       <rect width="512" height="122" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
       <rect width="512" height="4" rx="2" fill="#d97706"/>
 
-      <text x="16" y="24" class="tcs-card-title" fill="#92400e">Remittances Exceeding ₹7,00,000 / Year</text>
+      <text x="16" y="24" class="tcs-card-title" fill="#92400e">Remittances Exceeding ₹10,00,000 / Year</text>
       
       <!-- 20% TCS Badge -->
       <rect x="340" y="9" width="156" height="22" rx="11" fill="#fef3c7" stroke="#fde68a" stroke-width="1"/>
@@ -286,7 +286,7 @@
       <line x1="16" y1="38" x2="496" y2="38" stroke="#fef3c7" stroke-width="1"/>
 
       <circle cx="24" cy="56" r="2.5" fill="#d97706"/>
-      <text x="34" y="59" class="tcs-desc">20% TCS is levied <tspan font-weight="700" fill="#92400e">only on the incremental amount</tspan> exceeding ₹7 Lakh.</text>
+      <text x="34" y="59" class="tcs-desc">20% TCS applies <tspan font-weight="700" fill="#92400e">only to the eligible excess</tspan> above ₹10 Lakh.</text>
 
       <circle cx="24" cy="78" r="2.5" fill="#d97706"/>
       <text x="34" y="81" class="tcs-desc"><tspan font-weight="700" fill="#92400e">This is not an extra tax:</tspan> It is advance tax credited to your PAN.</text>
@@ -304,8 +304,8 @@
       <text x="84" y="27" class="tip-title">💡 Family Strategy (Tip)</text>
 
       <!-- Tip Text (2 clean, spacious lines) -->
-      <text x="172" y="21" class="tip-line">By executing remittances individually through husband and wife (up to ₹7 Lakh each),</text>
-      <text x="172" y="37" class="tip-line">A household can deploy up to ₹14 Lakh per financial year at 0% TCS with zero cash lock-in!</text>
+      <text x="172" y="21" class="tip-line">If spouses are separate remitters and investment owners, each may remit up to ₹10 Lakh,</text>
+      <text x="172" y="37" class="tip-line">or ₹20 Lakh combined at 0% TCS, assuming neither has other LRS remittances that year.</text>
     </g>
   </g>
   <text id="brand-watermark" x="570" y="597" text-anchor="middle" font-family="'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#0D7377" aria-hidden="true">Nidhi Pezhai</text>

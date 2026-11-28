@@ -3,7 +3,7 @@ language: ta
 title: "இந்தியாவிலிருந்து வெளிநாட்டுப் பங்குச்சந்தையில் முதலீடு செய்வது எப்படி?"
 description: "இந்தியாவிலிருந்து வெளிநாட்டு மற்றும் உலகளாவிய பங்குகளில் (Foreign Equity) முதலீடு செய்யும் 3 வழிகள்: இந்திய ஃபீடர் ஃபண்டுகள், நேரடி LRS முறை, 20% TCS விதிகள், W-8BEN படிவம், எஸ்டேட் வரி அபாயம், GIFT City மற்றும் புரோக்கர்கள் முழு ஒப்பீடு."
 date: 2026-10-18
-lastModified: 2026-10-19
+lastModified: 2026-11-28
 ogImage: "/assets/images/investing-in-us-stocks-from-india-banner.jpg"
 topics:
   - வெளிநாட்டு முதலீடு
@@ -45,13 +45,13 @@ keywords:
   <div style="background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #0D7377; border-radius: 10px; padding: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
     <div style="font-size: 12px; font-weight: 700; color: #0D7377; text-transform: uppercase; margin-bottom: 4px;">RBI LRS ஆண்டு வரம்பு</div>
     <div style="font-size: 20px; font-weight: 800; color: #0f172a;">$2,50,000 / ஆண்டு</div>
-    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">ஒரு இந்தியக் குடிமகன் ஆண்டுக்குச் சுமார் <strong>₹2.1 கோடி வரை</strong> சட்டப்பூர்வமாக வெளிநாட்டுப் பங்குகளில் முதலீடு செய்ய ரிசர்வ் வங்கி அனுமதிக்கிறது.</div>
+    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">இந்தியாவில் வசிக்கும் ஒரு தனிநபருக்கு, அனைத்து அனுமதிக்கப்பட்ட LRS பயன்பாடுகளையும் சேர்த்து, ஒரு நிதியாண்டுக்கு <strong>US$250,000</strong> வரம்பு பொருந்தும்.</div>
   </div>
 
   <div style="background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #d97706; border-radius: 10px; padding: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
     <div style="font-size: 12px; font-weight: 700; color: #d97706; text-transform: uppercase; margin-bottom: 4px;">TCS வரி விதிப்பு விதி</div>
-    <div style="font-size: 20px; font-weight: 800; color: #d97706;">₹7L வரை 0% | பிறகு 20%</div>
-    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">ஆண்டுக்கு ₹7 லட்சத்திற்குள் அனுப்பினால் <strong>0% TCS</strong>; ₹7 லட்சத்திற்கு மேல் <strong>20% TCS</strong> பிடித்தம் செய்யப்படும் (ITR-ல் திரும்பப் பெறலாம்).</div>
+    <div style="font-size: 20px; font-weight: 800; color: #d97706;">₹10L வரை 0% | பிறகு 20%</div>
+    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">முதலீட்டு LRS பணப்பரிமாற்றங்களில் ஆண்டுக்கு ₹10 லட்சம் வரை <strong>0% TCS</strong>; அதைத் தாண்டிய தகுதியான கூடுதல் தொகைக்கு மட்டும் <strong>20% TCS</strong> பிடிக்கப்படும்.</div>
   </div>
 
   <div style="background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #2563eb; border-radius: 10px; padding: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
@@ -62,8 +62,8 @@ keywords:
 
   <div style="background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #dc2626; border-radius: 10px; padding: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
     <div style="font-size: 12px; font-weight: 700; color: #dc2626; text-transform: uppercase; margin-bottom: 4px;">மறைமுக எஸ்டேட் வரி ஆபத்து</div>
-    <div style="font-size: 20px; font-weight: 800; color: #dc2626;">$60,000 உச்சவரம்பு!</div>
-    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">நேரடி அமெரிக்கப் பங்குகள் வைத்திருப்பவர் இறந்தால், $60,000-க்கு மேற்பட்ட சொத்துக்கு <strong>40% வரை அமெரிக்க எஸ்டேட் வரி</strong> விதிக்கப்படும்!</div>
+    <div style="font-size: 20px; font-weight: 800; color: #dc2626;">$60,000 filing threshold</div>
+    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">அமெரிக்கக் குடிமகன் அல்லாத, அங்கு வசிக்காதவரின் US-situated சொத்துகள் $60,000-ஐத் தாண்டினால், பொதுவாக <strong>Form 706-NA தாக்கல் செய்ய வேண்டும்</strong>; வரி கணக்கீடு தனிப்பட்ட சூழ்நிலையைப் பொறுத்தது.</div>
   </div>
 </div>
 
@@ -79,7 +79,7 @@ keywords:
     <a href="#lrs-and-tcs" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">2.2 நேரடி US புரோக்கர் &amp; LRS</a>
     <a href="#gift-city-ifsc" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">2.3 குஜராத் GIFT City (NSE IX)</a>
     <a href="#w8ben-and-taxes" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">3. படிவம் W-8BEN &amp; வரி விதிப்பு</a>
-    <a href="#us-estate-tax-danger" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">4. $60K அமெரிக்க எஸ்டேட் வரி ஆபத்து</a>
+    <a href="#us-estate-tax-danger" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">4. $60K estate-tax filing threshold</a>
     <a href="#action-plan" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">6. 5-படி செயல் திட்டம்</a>
     <a href="#faqs" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">7. அடிக்கடி கேட்கப்படும் கேள்விகள் (FAQs)</a>
   </div>
@@ -115,7 +115,7 @@ keywords:
 
 <h2 id="three-routes">2. இந்தியாவிலிருந்து முதலீடு செய்யும் 3 முக்கிய வழிகள்</h2>
 
-இந்தியக் குடிமக்கள் சர்வதேசப் பங்குகளை அடைவதற்கு 3 முக்கியப் பாதைகள் உள்ளன:
+இந்தியாவில் வசிக்கும் தனிநபர்கள் சர்வதேசப் பங்குகளை அடைவதற்கு 3 முக்கியப் பாதைகள் உள்ளன:
 
 <img src="/assets/images/us-investing-routes-comparison.svg" alt="இந்தியாவிலிருந்து அமெரிக்கப் பங்குச்சந்தையில் முதலீடு செய்யும் 3 வழிகள் ஒப்பீடு" width="1200" height="660" style="display:block;max-width:100%;height:auto;margin:20px 0;border-radius:12px">
 
@@ -123,10 +123,10 @@ keywords:
 | :--- | :--- | :--- | :--- |
 | **முதலீட்டு நாணயம்** | இந்திய ரூபாய் (INR) | அமெரிக்க டாலர் (USD) | அமெரிக்க டாலர் (USD) |
 | **LRS பணப்பரிமாற்றம்** | தேவையில்லை (வழக்கமான மியூச்சுவல் ஃபண்ட்) | **கட்டாயம் தேவை (Form A2)** | தேவை (LRS வழியே IFSC-க்கு மாற்றம்) |
-| **20% TCS வரி விதிப்பு** | **பொருந்தாது (0% TCS)** | ₹7 லட்சத்திற்கு மேல் 20% உண்டு | ₹7 லட்சத்திற்கு மேல் 20% உண்டு |
+| **20% TCS வரி விதிப்பு** | **பொருந்தாது (0% TCS)** | ₹10 லட்சத்தைத் தாண்டிய தகுதியான கூடுதல் தொகைக்கு 20% | ₹10 லட்சத்தைத் தாண்டிய தகுதியான கூடுதல் தொகைக்கு 20% |
 | **பங்குத் தேர்வு** | சர்வதேச ஃபண்ட் யூனிட்கள் மட்டுமே | அனைத்துப் பங்குகள் & சர்வதேச ETFs | குறிப்பிட்ட ~50 அமெரிக்கப் பங்குகள் |
 | **குறைந்தபட்சத் தொகை** | ₹500 SIP | $10 – $50 (பின்னப் பங்குகள் உண்டு) | 1 ரசீது பங்கு மதிப்பு |
-| **அமெரிக்க எஸ்டேட் வரி** | பூஜ்ஜியம் (இந்திய ஃபண்ட் என்பதால்) | **$60,000-க்கு மேல் 40% ஆபத்து உண்டு** | ஆய்வு நிலுவையில் உள்ளது |
+| **அமெரிக்க எஸ்டேட் வரி** | பொதுவாக US-situated சொத்து அல்ல | **US-situated சொத்துகள் $60,000-ஐத் தாண்டினால் பொதுவாக Form 706-NA filing தேவை; வரி இருக்கலாம்** | முதலீட்டின் சட்ட வடிவம்/அடிப்படைச் சொத்தைப் பொறுத்து ஆய்வு தேவை |
 | **யாருக்கு உகந்தது?** | தொடக்க நிலை மற்றும் எளிய SIP விரும்புவோர் | பெரிய முதலீட்டாளர்கள் ($5,000+) | புதிய இந்திய அமைப்பை விரும்புவோர் |
 
 ---
@@ -174,18 +174,18 @@ keywords:
 <img src="/assets/images/direct-lrs-remittance-process.svg" alt="நேரடி LRS வெளிநாட்டுப் பணப்பரிமாற்ற நடைமுறை மற்றும் TCS விதிகள்" width="1140" height="610" style="display:block;max-width:100%;height:auto;margin:20px 0;border-radius:12px">
 
 #### 1. தாராளமயமாக்கப்பட்ட பணப்பரிமாற்றத் திட்டம் (LRS - Liberalised Remittance Scheme):
-- இந்திய ரிசர்வ் வங்கியின் (RBI) விதிகளின்படி, இந்தியாவில் வசிக்கும் ஒவ்வொரு தனிநபரும் (மைனர் குழந்தைகள் உட்பட) ஒரு நிதியாண்டில் (ஏப்ரல் 1 முதல் மார்ச் 31 வரை) அதிகபட்சமாக **$2,50,000 (சுமார் ₹2.1 கோடி)** வரை வெளிநாட்டிற்குப் பணமாக அனுப்ப முடியும்.
+- இந்திய ரிசர்வ் வங்கியின் (RBI) விதிகளின்படி, **இந்தியாவில் வசிக்கும் ஒவ்வொரு தனிநபரும்** (மைனர் குழந்தைகள் உட்பட) ஒரு நிதியாண்டில் (ஏப்ரல் 1 முதல் மார்ச் 31 வரை) **US$250,000 வரை** அனுமதிக்கப்பட்ட current account மற்றும் capital account பரிவர்த்தனைகளுக்காக வெளிநாட்டிற்குப் பணம் அனுப்பலாம். இது இந்தியக் குடியுரிமையை அடிப்படையாகக் கொண்ட வெளிநாட்டுப் பங்கு முதலீட்டு allowance அல்ல; பயணம், கல்வி, மருத்துவம், பரிசு மற்றும் முதலீடு உள்ளிட்ட அனைத்து அனுமதிக்கப்பட்ட LRS பயன்பாடுகளும் இதே ஒட்டுமொத்த வரம்பிற்குள் சேரும் ([RBI LRS Master Direction](https://www.rbi.org.in/scripts/BS_ViewMasterDirections.aspx?id=10192)).
 - இதற்கு உங்கள் வங்கியின் நெட்பேங்கிங் மூலமாகவே **படிவம் A2 (Form A2)** மற்றும் ஃபெமா (FEMA) பிரகடனத்தை ஆன்லைனில் சமர்ப்பித்து, வெளிநாட்டுப் புரோக்கரின் அமெரிக்க வங்கிக் கணக்கிற்கு SWIFT வழியாகப் பணத்தை அனுப்பலாம்.
 
 #### 2. மூலத்தில் வரி வசூல் (TCS - Tax Collected at Source) விதிகள்:
-2023-2024 முதல் மத்திய அரசு வெளிநாட்டுப் பணப்பரிமாற்றங்களுக்கான TCS விதிகளைப் பின்வருமாறு மாற்றியமைத்துள்ளது:
-- **ஒரு நிதியாண்டில் ₹7,00,000 வரை அனுப்பினால்:** **0% TCS** (எந்த வரியும் பிடிக்கப்படாது).
-- **ஒரு நிதியாண்டில் ₹7,00,000-க்கு மேல் அனுப்பினால்:** அந்த ₹7 லட்சத்தைத் தாண்டிய கூடுதல் தொகைக்கு **20% TCS** பிடிக்கப்படும்!
-  - *உதாரணம்:* நீங்கள் ஒரு நிதியாண்டில் ₹10 லட்சம் அனுப்புகிறீர்கள் என்றால், முதல் ₹7 லட்சத்திற்கு 0% TCS. மீதமுள்ள ₹3 லட்சத்திற்கு 20% வீதம் **₹60,000-ஐ உங்கள் வங்கி TCS வரியாகப் பிடித்து வருமான வரித்துறைக்குச் செலுத்திவிடும்.**
+LRS கீழ் TCS வசூலிக்கப்படும் ஆண்டு வரம்பு ₹7 லட்சத்திலிருந்து **₹10 லட்சமாக** உயர்த்தப்பட்டுள்ளது ([மத்திய பட்ஜெட் 2025-26 சுருக்கம்](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2098353&lang=2&reg=3)). வெளிநாட்டுப் பங்கு முதலீடு போன்ற “all other” LRS நோக்கங்களுக்கு:
+- **ஒரு நிதியாண்டில் மொத்த LRS பணப்பரிமாற்றம் ₹10,00,000 வரை இருந்தால்:** **0% TCS**.
+- **₹10,00,000-ஐத் தாண்டினால்:** வரம்பைத் தாண்டிய தகுதியான கூடுதல் தொகைக்கு மட்டும் **20% TCS** ([ICICI Bank outward-remittance guidance](https://www.icici.bank.in/personal-banking/accounts/outward-remittance/outward-remittance-faqs)).
+  - *உதாரணம்:* அந்த நிதியாண்டில் வேறு LRS பணப்பரிமாற்றம் எதுவும் இல்லாமல் முதலீட்டிற்காக மொத்தம் **₹10 லட்சம்** அனுப்பினால், பிடிக்கப்படும் TCS **₹0**. ₹12 லட்சம் அனுப்பினால், ₹10 லட்சத்தைத் தாண்டிய ₹2 லட்சத்திற்கு 20% என **₹40,000 TCS** பிடிக்கப்படும்.
 
-> **முக்கியக் குறிப்பு:** **TCS என்பது கூடுதல் வரி அல்ல!** இது உங்கள் பெயரில் வருமான வரித்துறையிடம் செலுத்தப்படும் முன்கூட்டிய வரி (Advance Tax) ஆகும். உங்கள் ஆண்டு வருமான வரிக் கணக்கை (ITR) தாக்கல் செய்யும்போது, இந்த ₹60,000 தொகையை உங்கள் வரிக் கடனுடன் கழித்துக் கொள்ளலாம் அல்லது முழுப் பணத்தையும் வங்கிக் கணக்கிற்கே ரீஃபண்டாகப் (Refund) பெற்றுக் கொள்ளலாம்.
+> **முக்கியக் குறிப்பு:** **TCS என்பது தனியாக விதிக்கப்படும் இறுதி வரி அல்ல.** வசூலிக்கப்பட்ட தொகை உங்கள் PAN-க்கு எதிராக tax credit ஆகப் பதிவாகும்; ITR தாக்கல் செய்யும்போது உங்கள் வரிக் கடனுடன் ஈடுசெய்யலாம் அல்லது தகுந்தால் ரீஃபண்ட் கோரலாம்.
 >
-> **சாமர்த்தியமான வழிமுறை (Smart Strategy):** உங்கள் குடும்பத்தில் தம்பதியர் இருவர் இருந்தால், தலா ₹7 லட்சம் வீதம் ஆண்டுக்கு **₹14 லட்சம் வரை 0% TCS-ல்** எவ்வித பண முடக்கமும் இன்றி அமெரிக்கச் சந்தைக்கு மாற்றிக்கொள்ள முடியும்!
+> **தம்பதியர் எடுத்துக்காட்டு:** கணவன் மற்றும் மனைவி இருவரும் தனித்தனி resident individual remitters ஆகவும், தங்களது முதலீடுகள் மற்றும் பிற LRS பணப்பரிமாற்றங்கள் தனித்தனியாகவும் இருந்தால், தலா ₹10 லட்சம் வீதம் ஆண்டுக்கு மொத்தம் **₹20 லட்சம் வரை 0% TCS வரம்பிற்குள்** அனுப்ப முடியும். ஆனால் மற்ற LRS பயன்பாடுகளும் ஒவ்வொருவரின் ₹10 லட்சம் TCS threshold மற்றும் US$250,000 LRS limit கணக்கில் சேரும்; முதலீட்டின் உரிமை மற்றும் remitter விவரங்கள் உண்மையாக அந்தந்த நபருக்கே உரியதாக இருக்க வேண்டும்.
 
 </div>
 </details>
@@ -205,7 +205,7 @@ keywords:
   - இந்திய டீமேட் கணக்கு போன்ற அமைப்பிலேயே பங்குகள் டெபாசிட்டரியில் வைக்கப்படும்.
   - இந்தியாவிலுள்ள IFSC வங்கிக் கிளைகள் (Axis, ICICI Bank GIFT branches) வழியாக எளிதாக டாலர் மாற்றம் செய்யலாம்.
 - **வரம்புகள்:**
-  - இதுவும் ரிசர்வ் வங்கியின் LRS வரம்பிற்குள்தான் வருகிறது; எனவே ₹7 லட்சத்திற்கு மேல் 20% TCS இதற்கும் பொருந்தும்.
+  - இதுவும் ரிசர்வ் வங்கியின் LRS வரம்பிற்குள்தான் வருகிறது; முதலீட்டு remittance-களில் ₹10 லட்சத்தைத் தாண்டிய தகுதியான கூடுதல் தொகைக்கு 20% TCS பொருந்தும்.
   - தற்போதைக்கு இதில் வர்த்தகப் பணப்புழக்கம் (Trading Volume / Liquidity) மிகக் குறைவாக உள்ளது. சில டஜன் நிறுவனங்கள் மட்டுமே கிடைக்கின்றன. எனினும் எதிர்காலத்தில் இது ஒரு மாபெரும் மையமாக வளர வாய்ப்புள்ளது.
 
 </div>
@@ -258,16 +258,16 @@ keywords:
 
 ---
 
-<h2 id="us-estate-tax-danger">4. அமெரிக்க எஸ்டேட் வரி (US Estate Tax): பலரும் அறியாத $60,000 மறைமுக ஆபத்து!</h2>
+<h2 id="us-estate-tax-danger">4. அமெரிக்க எஸ்டேட் வரி (US Estate Tax): $60,000 filing threshold என்ன?</h2>
 
-இது பல நிதி ஆலோசகர்களும், யுடியூப் வீடியோக்களும் சொல்லத் தவறுகின்ற மிகக் கொடூரமான நிதர்சனம்!
+நேரடி அமெரிக்கச் சொத்துகளில் முதலீடு செய்யும்போது, $60,000 எண்ணை “அதற்கு மேல் உள்ள அனைத்திற்கும் உடனடியாக 40% வரி” என்று புரிந்துகொள்ளக் கூடாது.
 
-அமெரிக்காவில் **எஸ்டேட் வரி (Estate Tax)** என்ற ஒரு சட்டம் உண்டு. ஒரு முதலீட்டாளர் எதிர்பாராதவிதமாக இறந்துவிட்டால், அவரது பங்குகள் அவரது வாரிசுகளுக்கு மாற்றப்படும்போது அமெரிக்க அரசு இந்த வரியை வசூலிக்கிறது.
+அமெரிக்கக் குடிமகனும் அல்லாமல் அமெரிக்காவில் வசிப்பவரும் அல்லாத ஒருவரின் estate-ல், நேரடி அமெரிக்க நிறுவனப் பங்குகள் போன்ற **US-situated assets** இருந்தால் அமெரிக்க estate-tax விதிகள் பொருந்தலாம். இறந்த நாளில் அவற்றின் fair market value **$60,000-ஐத் தாண்டினால், executor பொதுவாக Form 706-NA தாக்கல் செய்ய வேண்டும்**. இது முதன்மையாக filing threshold; உண்மையில் செலுத்த வேண்டிய வரி, deductions, credits, சொத்தின் தன்மை மற்றும் பொருந்தக்கூடிய treaty உள்ளிட்ட விவரங்களைப் பொறுத்து கணக்கிடப்படும் ([IRS guidance](https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns)).
 
-<img src="/assets/images/us-estate-tax-comparison.svg" alt="அமெரிக்க எஸ்டேட் வரி (US Estate Tax) ஒப்பீடு மற்றும் $60,000 மறைமுக ஆபத்து" width="1140" height="620" style="display:block;max-width:100%;height:auto;margin:20px 0;border-radius:12px">
+<img src="/assets/images/us-estate-tax-comparison.svg" alt="அமெரிக்க எஸ்டேட் வரி (US Estate Tax) மற்றும் $60,000 Form 706-NA filing threshold விளக்கம்" width="1140" height="620" style="display:block;max-width:100%;height:auto;margin:20px 0;border-radius:12px">
 
-- நீங்கள் ஆப்பிள், கூகுள் போன்ற நேரடிப் பங்குகளையோ அல்லது அமெரிக்காவில் பதிவு செய்யப்பட்ட Vanguard (VOO), SPDR (SPY) போன்ற அமெரிக்க ETFs-களையோ வாங்கி வைத்திருந்து, உங்கள் முதலீட்டுத் தொகுப்பின் மதிப்பு (Portfolio Value) $60,000-ஐத் (சுமார் ₹50 லட்சம்) தாண்டும்போது நீங்கள் இறக்க நேரிட்டால்:
-- **$60,000-க்கு மேற்பட்ட உங்கள் சொத்து மதிப்பில் 40% வரை அமெரிக்க அரசு வரியாகப் பிடித்துக்கொள்ளும்!** உங்கள் குடும்ப வாரிசுகளுக்கு மீதமுள்ள பணம் மட்டுமே போய்ச் சேரும்.
+- ஆப்பிள், கூகுள் போன்ற நேரடி அமெரிக்க நிறுவனப் பங்குகள் பொதுவாக US-situated assets ஆகக் கருதப்படுகின்றன; அவை வெளிநாட்டு broker அல்லது nominee பெயரில் இருந்தாலும் இந்த வகைப்பாடு மாறாது என IRS குறிப்பிடுகிறது.
+- அமெரிக்காவில் பதிவு செய்யப்பட்ட Vanguard VOO, SPDR SPY போன்ற ETFs-களின் estate-tax நிலையும் கவனமாக ஆய்வு செய்யப்பட வேண்டும். மொத்த US-situated assets $60,000-ஐத் தாண்டினால் Form 706-NA filing பொதுவாக தேவைப்படலாம்; **$60,000-ஐத் தாண்டிய முழுத் தொகைக்கும் தானாக 40% வரி விதிக்கப்படும் என்று அர்த்தமில்லை.**
 
 <details open style="margin-top: 16px; border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #ffffff;">
 <summary style="padding: 14px 18px; cursor: pointer; font-weight: 700; color: #0D7377; background: #f0fdfa; border-bottom: 1px solid #cbd5e1; display: flex; justify-content: space-between; align-items: center;">
@@ -339,7 +339,7 @@ keywords:
         </td>
         <td style="padding: 14px; vertical-align: top;">
           <div style="font-weight: 700; color: #dc2626;">✗ இல்லை (US மட்டுமே)</div>
-          <div style="font-size: 11.5px; color: #475569; margin-top: 3px;">நேரடி US பங்குகள் மட்டுமே ($60K வரி ஆபத்து உண்டு)</div>
+          <div style="font-size: 11.5px; color: #475569; margin-top: 3px;">நேரடி US பங்குகள் மட்டுமே ($60K Form 706-NA filing threshold கவனம்)</div>
         </td>
         <td style="padding: 14px; vertical-align: top;">
           <div style="font-weight: 600; color: #0f172a;">எளிய மொபைல் ஆப் &amp; தொடக்க நிலை அமெரிக்க முதலீட்டாளர்கள்</div>
@@ -357,7 +357,7 @@ keywords:
         </td>
         <td style="padding: 14px; vertical-align: top;">
           <div style="font-weight: 700; color: #dc2626;">✗ இல்லை (US மட்டுமே)</div>
-          <div style="font-size: 11.5px; color: #475569; margin-top: 3px;">நேரடி US பங்குகள் மட்டுமே ($60K வரி ஆபத்து உண்டு)</div>
+          <div style="font-size: 11.5px; color: #475569; margin-top: 3px;">நேரடி US பங்குகள் மட்டுமே ($60K Form 706-NA filing threshold கவனம்)</div>
         </td>
         <td style="padding: 14px; vertical-align: top;">
           <div style="font-weight: 600; color: #0f172a;">ஒரே செயலியில் இந்திய + அமெரிக்க முதலீடுகளைக் கண்காணிக்க விரும்புவோர்</div>
@@ -408,10 +408,10 @@ keywords:
    - W-8BEN படிவம் சமர்ப்பிப்பதன் மூலம் மூலதன லாபத்திற்கு **0% வரி** மற்றும் டிவிடெண்டிற்கு **25% வரிச்சலுகை** உறுதிசெய்யப்படுகிறது.
 3. **படி 3: நிதியை மாற்றுங்கள் (Fund Transfer &amp; TCS Planning):**
    - வங்கியின் நெட்பேங்கிங் Forex தளம் வழியே Form A2 சமர்ப்பித்துப் பணம் அனுப்புங்கள்.
-   - வங்கிக் கட்டணங்களைக் கவனியுங்கள் (Forex Markup 0.5% - 1.5%). ஆண்டுக்கு ₹7 லட்சத்திற்குள் அனுப்புவதன் மூலம் 20% TCS பண முடக்கத்தைத் தவிருங்கள் (கணவன் + மனைவி இருவரும் தலா ₹7L வீதம் ₹14L வரை அனுப்பலாம்).
+   - வங்கிக் கட்டணங்களைக் கவனியுங்கள் (Forex Markup 0.5% - 1.5%). ஒரு நிதியாண்டில் பிற LRS பணப்பரிமாற்றங்கள் இல்லாவிட்டால், முதலீட்டிற்கான ₹10 லட்சம் வரை 0% TCS; தம்பதியர் உண்மையான தனித்தனி remitter மற்றும் முதலீட்டு உரிமையாளர்களாக இருந்தால் தலா ₹10 லட்சம் வீதம் ₹20 லட்சம் வரை 0% TCS வரம்பிற்குள் அனுப்பலாம்.
 4. **படி 4: பரந்த சந்தைக் குறியீடுகளில் முதலீடு செய்யுங்கள் (Index Portfolio &amp; Irish ETFs):**
    - தனிப்பட்ட நிறுவனப் பங்குகளைத் தேடி அலையாமல், அமெரிக்காவின் டாப் 500 நிறுவனங்களை உள்ளடக்கிய **S&P 500 ETF (VOO அல்லது CSPX)** அல்லது உலகளாவிய **All-World ETF (VWRA)** ஆகியவற்றில் முதலீடு செய்யுங்கள்.
-   - உங்கள் முதலீட்டுத் தொகை $50,000-ஐத் தாண்டும்போது, $60K அமெரிக்க எஸ்டேட் வரி ஆபத்திலிருந்து 100% தப்பிக்க அயர்லாந்து நாட்டில் பதிவு செய்யப்பட்ட **Irish UCITS ETFs (CSPX / VUAA)** வாங்குங்கள்.
+   - நேரடி US-situated சொத்துகள் $60,000 filing threshold-ஐ அணுகும்போது, estate-tax மற்றும் Form 706-NA தாக்கல் விளைவுகளைத் தகுதியான வரி ஆலோசகருடன் பரிசீலியுங்கள். அயர்லாந்தில் பதிவு செய்யப்பட்ட **Irish UCITS ETFs (CSPX / VUAA)** போன்ற மாற்றுகளைத் தேர்வுசெய்யும் முன் fund domicile, உங்கள் வரி வசிப்பிடம் மற்றும் தனிப்பட்ட சூழ்நிலையைச் சரிபார்க்கவும்.
 5. **படி 5: வரி ஆவணங்களைப் பராமரியுங்கள் (ITR Schedule FA Compliance):**
    - ஆண்டு இறுதியில் புரோக்கர் தரும் கணக்கு அறிக்கையைப் பெற்று, ITR-2 அல்லது ITR-3 தாக்கல் செய்து **Schedule FA** அட்டவணையில் வெளிநாட்டுச் சொத்து விவரங்களைக் கட்டாயம் அறிவிக்க வேண்டும்.
    - பிடித்தம் செய்யப்பட்ட 25% அமெரிக்க டிவிடெண்ட் வரிக்கு **படிவம் 67 (Form 67 - FTC)** தாக்கல் செய்து இந்திய வரியிலிருந்து விலக்குப் பெறுங்கள்.
@@ -499,14 +499,17 @@ keywords:
 
 தொடக்க நிலை முதலீட்டாளர்கள் இந்திய ஃபீடர் ஃபண்டுகள் வழியே தங்களின் முதல் உலகளாவிய அடியை எடுத்து வைக்கலாம்; கணிசமான மூலதனம் கொண்டவர்கள் சர்வதேச புரோக்கர்கள் வழியே S&P 500 மற்றும் உலகளாவிய ETFs-ல் முதலீடு செய்து டாலர் சொத்துகளை உருவாக்கலாம்.
 
-**சரியான விதிமுறைகளைப் பின்பற்றி, ₹7 லட்சம் TCS வரம்பைத் திட்டமிட்டு, Schedule FA வழியே சட்டப்பூர்வமாக அறிவித்து, உலகின் மாபெரும் தொழில்நுட்ப ஜாம்பவான்களின் வளர்ச்சியில் நீங்களும் இணையுங்கள்!**
+**சரியான விதிமுறைகளைப் பின்பற்றி, ₹10 லட்சம் TCS வரம்பையும் ஒட்டுமொத்த LRS பயன்பாடுகளையும் திட்டமிட்டு, Schedule FA வழியே சட்டப்பூர்வமாக அறிவித்து, உலகின் மாபெரும் தொழில்நுட்ப ஜாம்பவான்களின் வளர்ச்சியில் நீங்களும் இணையுங்கள்!**
 
 ---
 
 > **பொறுப்புத் துறப்பு (Disclaimer):** இக்கட்டுரை நிதி விழிப்புணர்வு மற்றும் கல்வி நோக்கத்திற்காக மட்டுமே எழுதப்பட்டுள்ளது. இது குறிப்பிட்ட வெளிநாட்டுப் பங்குகள் அல்லது திட்டங்களுக்கான நேரடிப் பரிந்துரை அல்ல. சர்வதேச முதலீடுகளில் நாணய மாற்று விகித அபாயங்களும், வெளிநாட்டுச் சந்தை ஏற்ற இறக்கங்களும் உண்டு. முதலீடு செய்வதற்கு முன் உங்கள் தணிக்கையாளர் (CA) அல்லது SEBI பதிவுபெற்ற முதலீட்டு ஆலோசகரின் (RIA) ஆலோசனையைப் பெறவும்.
 
 ### அதிகாரப்பூர்வ தகவல் & ஒழுங்குமுறை இணையதளங்கள்:
-- [Reserve Bank of India — LRS Scheme FAQs](https://www.rbi.org.in/)
+- [Press Information Bureau — Union Budget 2025-26: LRS TCS threshold ₹7 லட்சத்திலிருந்து ₹10 லட்சமாக உயர்வு](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2098353&lang=2&reg=3)
+- [ICICI Bank — Outward Remittance FAQs மற்றும் நடைமுறை TCS எடுத்துக்காட்டுகள்](https://www.icici.bank.in/personal-banking/accounts/outward-remittance/outward-remittance-faqs)
+- [Reserve Bank of India — Master Direction: Liberalised Remittance Scheme (LRS)](https://www.rbi.org.in/scripts/BS_ViewMasterDirections.aspx?id=10192)
+- [US IRS — Nonresident estates, US-situated assets மற்றும் $60,000 Form 706-NA filing threshold](https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns)
 - [RBI Database on Indian Economy (DBIE) — Historical Exchange Rates](https://dbie.rbi.org.in/)
 - [Federal Reserve Bank of St. Louis (FRED) — USD/INR Spot Exchange Rate History](https://fred.stlouisfed.org/series/DEXINUS)
 - [Income Tax Department of India — TCS & Foreign Assets](https://www.incometax.gov.in/)

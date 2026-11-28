@@ -85,7 +85,7 @@
   <path d="M 56 52 L 58 54 L 61 50" stroke="#ffffff" stroke-width="1.2" fill="none" stroke-linecap="round"/>
 
   <text x="86" y="38" class="header-tamil">உயில் எழுதும்போது பின்பற்ற வேண்டிய 9 சிறந்த நடைமுறைகள்</text>
-  <text x="86" y="60" class="header-sub">9 Essential Best Practices: குடும்பப் பிணக்குகள் &amp; சட்ட வழக்குகளற்ற அசைக்க முடியாத உயில் தயாரிப்பு</text>
+  <text x="86" y="60" class="header-sub">9 Essential Best Practices: தெளிவான, முறையாகச் சான்றொப்பமிடப்பட்ட உயில் தயாரிப்பு</text>
 
   <!-- ================= ROW 1 (Cards 1, 2, 3) ================= -->
 
@@ -235,12 +235,12 @@
     <text x="30" y="113" class="bullet-text">மொபைலில் வீடியோவாகப் பதிவு செய்க.</text>
 
     <circle cx="20" cy="132" r="2.5" fill="#7c3aed"/>
-    <text x="30" y="136" class="bullet-text">"நினைவாற்றல் இன்றி எழுதப்பட்டது"</text>
-    <text x="30" y="151" class="bullet-text">என்ற குற்றச்சாட்டுகளை உடைத்தெறியும்.</text>
+    <text x="30" y="136" class="bullet-text">மனத்தகுதி சர்ச்சையில் இது துணை</text>
+    <text x="30" y="151" class="bullet-text">ஆதாரமாக உதவலாம்; முடிவானதல்ல.</text>
 
     <!-- Bottom Tag -->
     <rect x="16" y="170" width="155" height="22" rx="11" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1"/>
-    <text x="93" y="185" class="tag-text" fill="#6d28d9">மறுக்கவொணா டிஜிட்டல் சான்று</text>
+    <text x="93" y="185" class="tag-text" fill="#6d28d9">துணை டிஜிட்டல் ஆதாரம்</text>
   </g>
 
   <!-- CARD 6: விருப்பக் கடிதம் -->
@@ -382,7 +382,7 @@
 
     <!-- Two-Line Contained Text -->
     <text x="78" y="29" class="footer-title-tamil">பொன்னான விதி (Golden Rule): பயனாளிகள் (Beneficiaries) ஒருபோதும் உயிலில் சாட்சிகளாகக் கையொப்பமிடக் கூடாது!</text>
-    <text x="78" y="52" class="footer-desc-tamil">மருத்துவரிடம் பெறும் மனத்தகுதிச் சான்றிதழும், நம்மைவிட 15–20 வயது இளைய சாட்சிகளும் உயிலுக்கு அசைக்க முடியாத சட்ட வலிமையை வழங்கும்.</text>
+    <text x="78" y="52" class="footer-desc-tamil">மருத்துவக் கருத்தும் பொருத்தமான சாட்சிகளும் ஆதாரமாக உதவலாம்; அவை உயிலின் செல்லுபடியாக்கலை உறுதிசெய்யாது.</text>
   </g>
   <text id="brand-watermark" x="600" y="882" text-anchor="middle" font-family="'Noto Sans Tamil', 'Tamil Sangam MN', 'Latha', sans-serif" font-size="16" font-weight="700" fill="#0D7377" aria-hidden="true">நிதிப்பேழை</text>
 </svg>

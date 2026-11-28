@@ -158,9 +158,9 @@
     <!-- Cons Box -->
     <rect x="15" y="210" width="330" height="78" rx="8" fill="#fffbeb" stroke="#fef3c7" stroke-width="1"/>
     <text x="23" y="227" class="section-heading" fill="#b45309">✗ Cons &amp; Cautionary Factors:</text>
-    <text x="23" y="245" class="bullet-text">• 20% TCS cash lock-in above ₹7L per fiscal year.</text>
+    <text x="23" y="245" class="bullet-text">• 20% TCS on eligible remittances above ₹10L per fiscal year.</text>
     <text x="23" y="262" class="bullet-text">• Bank SWIFT &amp; Forex markup charges apply.</text>
-    <text x="23" y="279" class="bullet-text">• Punitive 40% US Estate Tax risk over $60K.</text>
+    <text x="23" y="279" class="bullet-text">• Form 706-NA may be required when US assets exceed $60K.</text>
 
     <!-- LRS & Tax Info -->
     <rect x="15" y="294" width="330" height="52" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
@@ -222,8 +222,8 @@
 
     <text x="56" y="27" class="footer-title">🌟 The Golden Rule &amp; Investor Takeaway:</text>
     <text x="56" y="47" class="footer-desc">• Beginners: Indian Feeder Funds (FoF) via regular SIP are the simplest, hassle-free entry point!</text>
-    <text x="56" y="65" class="footer-desc">• Direct US Investors: Keep remittances within ₹7 Lakhs/year to avoid 20% TCS cash lock-in (or ₹14L per couple).</text>
-    <text x="56" y="83" class="footer-desc">• Over $60,000: Invest via Irish-domiciled UCITS ETFs (LSE) to eliminate the punitive 40% US Estate Tax trap.</text>
+    <text x="56" y="65" class="footer-desc">• Direct US investors: 20% TCS applies only to eligible LRS remittances above ₹10 Lakh per financial year.</text>
+    <text x="56" y="83" class="footer-desc">• US-situated assets above $60,000 generally trigger Form 706-NA filing; obtain individual tax advice.</text>
   </g>
   <text id="brand-watermark" x="600" y="647" text-anchor="middle" font-family="'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#0D7377" aria-hidden="true">Nidhi Pezhai</text>
 </svg>

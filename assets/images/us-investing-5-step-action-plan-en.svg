@@ -181,14 +181,14 @@
     <text x="270" y="30" class="bullet-text">Submit Form A2 via bank netbanking Forex portal and initiate SWIFT transfer.</text>
 
     <circle cx="260" cy="49" r="2.5" fill="#d97706"/>
-    <text x="270" y="52" class="bullet-text">0% TCS up to ₹7L/year; 100% of capital reaches USD wallet without cash lock-in.</text>
+    <text x="270" y="52" class="bullet-text">0% TCS up to ₹10L/year; include other LRS remittances when testing the threshold.</text>
 
     <circle cx="260" cy="71" r="2.5" fill="#d97706"/>
-    <text x="270" y="74" class="bullet-text">Family strategy: Husband + Wife can remit ₹7L each (up to ₹14 Lakh/year at 0% TCS).</text>
+    <text x="270" y="74" class="bullet-text">Spouses: ₹10L each, ₹20L combined at 0% TCS, if separately owned and no other LRS use.</text>
 
     <!-- Right Box: Summary Highlight Badge -->
     <rect x="830" y="14" width="232" height="52" rx="8" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
-    <text x="946" y="35" class="highlight-badge-title" fill="#b45309">0% TCS up to ₹7L (No Lock-in)</text>
+    <text x="946" y="35" class="highlight-badge-title" fill="#b45309">0% TCS up to ₹10L (No Lock-in)</text>
     <text x="946" y="52" class="highlight-badge-sub" fill="#64748b">USD credited in 24 - 48 Hours</text>
   </g>
 
@@ -218,7 +218,7 @@
     <text x="270" y="52" class="bullet-text">As portfolio scales towards $50,000: Transition into Irish-domiciled UCITS ETFs.</text>
 
     <circle cx="260" cy="71" r="2.5" fill="#16a34a"/>
-    <text x="270" y="74" class="bullet-text">Irish ETFs eliminate $60K US Estate Tax completely (0% tax) with 15% dividend rate.</text>
+    <text x="270" y="74" class="bullet-text">US assets over $60K may trigger Form 706-NA filing; verify fund domicile and tax status.</text>
 
     <!-- Right Box: Summary Highlight Badge -->
     <rect x="830" y="14" width="232" height="52" rx="8" fill="#f0fdfa" stroke="#86efac" stroke-width="1.2"/>

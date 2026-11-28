@@ -4,7 +4,7 @@ eleventyExcludeFromCollections: false
 title: "How to Invest in US & Foreign Stocks from India: The Complete Guide"
 description: "3 routes to invest in global equity from India: Indian Feeder Funds, direct LRS, 20% TCS rules, Form W-8BEN, US Estate Tax danger, GIFT City, and broker comparison."
 date: 2026-10-18
-lastModified: 2026-10-19
+lastModified: 2026-11-28
 ogImage: "/assets/images/investing-in-us-stocks-from-india-banner.jpg"
 topics:
   - Foreign Investment
@@ -46,13 +46,13 @@ This comprehensive guide breaks down the rules, tax mechanics, and actionable pa
   <div style="background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #0D7377; border-radius: 10px; padding: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
     <div style="font-size: 12px; font-weight: 700; color: #0D7377; text-transform: uppercase; margin-bottom: 4px;">RBI LRS Annual Ceiling</div>
     <div style="font-size: 20px; font-weight: 800; color: #0f172a;">$250,000 / Year</div>
-    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">Under RBI's LRS route, an Indian resident can remit up to <strong>~$250,000 (~₹2.1 Crore) per financial year</strong> legally into foreign equities.</div>
+    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">A resident individual may remit up to <strong>US$250,000 per financial year</strong> across all permitted LRS current- and capital-account uses.</div>
   </div>
 
   <div style="background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #d97706; border-radius: 10px; padding: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
     <div style="font-size: 12px; font-weight: 700; color: #d97706; text-transform: uppercase; margin-bottom: 4px;">TCS Remittance Threshold</div>
-    <div style="font-size: 20px; font-weight: 800; color: #d97706;">0% up to ₹7L | 20% Beyond</div>
-    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">Remittances up to ₹7 Lakh incur <strong>0% TCS</strong>; amounts exceeding ₹7 Lakh incur <strong>20% TCS</strong> (adjustable against advance tax in your ITR).</div>
+    <div style="font-size: 20px; font-weight: 800; color: #d97706;">0% up to ₹10L | 20% Beyond</div>
+    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">For investment remittances, the first ₹10 Lakh in a financial year incurs <strong>0% TCS</strong>; <strong>20% TCS</strong> applies only to the eligible excess.</div>
   </div>
 
   <div style="background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #2563eb; border-radius: 10px; padding: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
@@ -63,8 +63,8 @@ This comprehensive guide breaks down the rules, tax mechanics, and actionable pa
 
   <div style="background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #dc2626; border-radius: 10px; padding: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
     <div style="font-size: 12px; font-weight: 700; color: #dc2626; text-transform: uppercase; margin-bottom: 4px;">US Estate Tax Risk</div>
-    <div style="font-size: 20px; font-weight: 800; color: #dc2626;">$60,000 Exemption Cap!</div>
-    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">Upon the investor's demise, US-sited assets exceeding $60,000 face a confiscatory <strong>US Estate Tax of up to 40%</strong>!</div>
+    <div style="font-size: 20px; font-weight: 800; color: #dc2626;">$60,000 Filing Threshold</div>
+    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">For a relevant nonresident estate, US-situated assets above $60,000 generally trigger a <strong>Form 706-NA filing requirement</strong>; the actual tax calculation depends on the estate's circumstances.</div>
   </div>
 </div>
 
@@ -80,7 +80,7 @@ This comprehensive guide breaks down the rules, tax mechanics, and actionable pa
     <a href="#lrs-and-tcs" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">2.2 Direct US Broker &amp; LRS</a>
     <a href="#gift-city-ifsc" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">2.3 GIFT City IFSC (NSE IX)</a>
     <a href="#w8ben-and-taxes" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">3. Form W-8BEN &amp; Taxation</a>
-    <a href="#us-estate-tax-danger" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">4. $60K Estate Tax Trap</a>
+    <a href="#us-estate-tax-danger" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">4. $60K Estate-Tax Filing Threshold</a>
     <a href="#broker-comparison" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">5. Broker Platform Comparison</a>
     <a href="#action-plan" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">6. 5-Step Action Plan</a>
     <a href="#faqs" style="font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9999px; background: #e6f5f3; color: #0D7377; text-decoration: none; border: 1px solid #b2dfdb;">7. FAQs</a>
@@ -125,10 +125,10 @@ Indian resident individuals have three main avenues to gain international equity
 | :--- | :--- | :--- | :--- |
 | **Investment Currency** | Indian Rupee (INR) | US Dollar (USD) | US Dollar (USD) |
 | **LRS Remittance Requirement** | None (regular mutual fund) | **Mandatory (Form A2 / SWIFT)** | Mandatory (LRS transfer to IFSC) |
-| **20% TCS Applicability** | **Exempt (0% TCS)** | Applies above ₹7 Lakh | Applies above ₹7 Lakh |
+| **20% TCS Applicability** | **Exempt (0% TCS)** | 20% on the eligible excess above ₹10 Lakh | 20% on the eligible excess above ₹10 Lakh |
 | **Asset Universe** | International fund units only | Direct stocks & global ETFs | ~50 selected US stocks (receipts) |
 | **Minimum Ticket Size** | ₹500 SIP | $10 – $50 (fractional shares allowed) | Price of 1 receipt share |
-| **US Estate Tax Exposure** | Zero (domestic mutual fund units) | **Up to 40% tax above $60,000** | Under ongoing regulatory review |
+| **US Estate Tax Exposure** | Generally not a US-situated asset | **Form 706-NA generally required when US-situated assets exceed $60,000; tax may apply** | Depends on the receipt's legal form and underlying asset |
 | **Ideal For** | Beginners & systematic monthly SIPs | Substantial portfolios ($5,000+) | Investors wanting Indian IFSC rails |
 
 ---
@@ -176,18 +176,18 @@ If you want to own direct shares of individual companies (such as Apple, Microso
 <img src="../../../assets/images/direct-lrs-remittance-process-en.svg" alt="Direct LRS Remittance Process and TCS Regulations" width="1140" height="610" style="display:block;max-width:100%;height:auto;margin:20px 0;border-radius:12px">
 
 #### 1. The Liberalised Remittance Scheme (LRS):
-- Under RBI's LRS guidelines, resident individuals (including minors) can remit up to **$250,000 per financial year** (April 1 to March 31) for permissible capital and current account transactions.
+- Under RBI's LRS guidelines, **resident individuals** (including minors) can remit up to **US$250,000 per financial year** (April 1 to March 31) across permitted current- and capital-account transactions. This is not a rupee-denominated foreign-stock allowance for Indian citizens: travel, education, medical treatment, gifts and investments all count toward the same overall limit ([RBI LRS Master Direction](https://www.rbi.org.in/scripts/BS_ViewMasterDirections.aspx?id=10192)).
 - You initiate this remittance via your bank's net banking portal by submitting **Form A2** and a FEMA declaration, transferring funds to your overseas broker's custodial account via SWIFT.
 
 #### 2. Tax Collected at Source (TCS) Rules:
-The statutory TCS rules on outward LRS remittances for investments operate as follows:
-- **Remittances up to ₹7,00,000 in a financial year:** **0% TCS** (no tax collected at source).
-- **Remittances exceeding ₹7,00,000 in a financial year:** A **20% TCS** is levied strictly on the amount exceeding the ₹7 Lakh threshold.
-  - *Example:* If you remit ₹10 Lakh in a financial year, the first ₹7 Lakh incurs 0% TCS. The incremental ₹3 Lakh attracts a 20% TCS of **₹60,000**, which your remitting bank deducts and remits directly to the Income Tax Department against your PAN.
+The annual threshold for collecting TCS on LRS remittances has increased from ₹7 Lakh to **₹10 Lakh** ([Government of India, Union Budget 2025-26 summary](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2098353&lang=2&reg=3)). For foreign-equity investments and other LRS purposes in the “all other” category:
+- **Aggregate LRS remittances up to ₹10,00,000 in a financial year:** **0% TCS**.
+- **Aggregate remittances exceeding ₹10,00,000:** **20% TCS** applies only to the eligible amount above the threshold ([ICICI Bank outward-remittance guidance](https://www.icici.bank.in/personal-banking/accounts/outward-remittance/outward-remittance-faqs)).
+  - *Example:* If you remit **₹10 Lakh** for investment and have made no other LRS remittance during that financial year, the TCS is **₹0**. If you remit ₹12 Lakh, 20% applies to the ₹2 Lakh excess, resulting in **₹40,000 TCS**.
 
-> **Crucial Clarification:** **TCS is not an additional final tax!** It is an advance tax credited directly to your PAN. When you file your annual Income Tax Return (ITR), you can adjust this ₹60,000 against your total tax liability or claim it as a direct bank refund if you have zero net tax liability.
+> **Crucial Clarification:** **TCS is not a separate final tax.** The amount collected is reported as a tax credit against your PAN. You may set it off against your final tax liability when filing the ITR or claim an eligible refund.
 >
-> **Smart Allocation Strategy:** A married couple can remit up to ₹7 Lakh each, enabling the household to deploy up to **₹14 Lakh per year at 0% TCS** without tying up capital in advance tax refunds!
+> **Spouse example:** If both spouses are separate resident-individual remitters, each owns the corresponding investment, and neither has made another LRS remittance that year, each may remit ₹10 Lakh—**₹20 Lakh combined—within the 0% TCS threshold**. Each person's other LRS uses count toward that person's ₹10 Lakh TCS threshold and US$250,000 LRS limit; ownership and remitter details must genuinely belong to the respective spouse.
 
 </div>
 </details>
@@ -207,7 +207,7 @@ To establish an international financial center within India's jurisdiction, the 
   - Depository custody operates under an Indian regulatory umbrella.
   - Simplified dollar remittances via IFSC banking units (IBUs) established by major domestic banks (e.g., Axis, ICICI).
 - **Current Limitations:**
-  - Remittances to GIFT City still fall under the RBI LRS window, meaning the 20% TCS threshold above ₹7 Lakh continues to apply.
+  - Remittances to GIFT City still fall under the RBI LRS window; for investment remittances, 20% TCS applies to the eligible excess above ₹10 Lakh.
   - Trading volumes and secondary market liquidity are currently modest compared to deep US exchanges, with trading restricted to approximately 50 selected US tickers.
 
 </div>
@@ -260,16 +260,14 @@ When opening an account with an international broker, the single most critical t
 
 ---
 
-<h2 id="us-estate-tax-danger">4. The US Estate Tax: The Hidden $60,000 Trap Every Investor Must Know</h2>
+<h2 id="us-estate-tax-danger">4. US Estate Tax: What the $60,000 Filing Threshold Means</h2>
 
-This is one of the most critical risks that many financial tutorials overlook.
+For an estate belonging to someone who was neither a US citizen nor US domiciliary, direct shares in US corporations and certain other **US-situated assets** may fall within the US estate-tax regime. If their fair market value at death exceeds **$60,000, the executor generally must file Form 706-NA**. The $60,000 figure is primarily a filing threshold; actual tax depends on deductions, credits, asset classification, applicable treaties and the estate's circumstances ([IRS guidance](https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns)).
 
-Under US tax law, the **US Estate Tax** is levied on the transfer of an individual's assets upon their death. While US citizens enjoy a lifetime estate tax exemption exceeding $13 million, the rules for non-resident aliens (NRAs) are dramatically different:
+<img src="../../../assets/images/us-estate-tax-comparison-en.svg" alt="US estate tax and the $60,000 Form 706-NA filing threshold for nonresident estates" width="1140" height="620" style="display:block;max-width:100%;height:auto;margin:20px 0;border-radius:12px">
 
-<img src="../../../assets/images/us-estate-tax-comparison-en.svg" alt="US Estate Tax Comparison and the $60,000 Non-Resident Alien Trap" width="1140" height="620" style="display:block;max-width:100%;height:auto;margin:20px 0;border-radius:12px">
-
-- If an Indian resident holds direct US-sited assets—such as individual shares of Apple, Google, or US-domiciled ETFs like Vanguard S&P 500 (VOO) or SPDR (SPY)—the estate tax exemption limit is **only $60,000 (roughly ₹50 Lakh)**!
-- **Any US-sited portfolio value exceeding $60,000 is subject to a progressive US estate tax rate of up to 40% upon the investor's death!** The IRS can confiscate up to 40% of the surplus before the remaining portfolio is transferred to legal heirs.
+- Shares of US corporations are generally US-situated assets even when held through a foreign broker, nominee or certificates maintained abroad. US-domiciled ETFs such as Vanguard VOO and SPDR SPY also require careful estate-tax analysis.
+- When the estate's total US-situated assets exceed $60,000, Form 706-NA is generally required. **This does not mean that the entire amount above $60,000 is automatically taxed at 40%.** The executor should obtain estate-specific US tax advice.
 
 <details open style="margin-top: 16px; border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #ffffff;">
 <summary style="padding: 14px 18px; cursor: pointer; font-weight: 700; color: #0D7377; background: #f0fdfa; border-bottom: 1px solid #cbd5e1; display: flex; justify-content: space-between; align-items: center;">
@@ -341,7 +339,7 @@ A side-by-side comparison of the leading platforms used by Indian residents for 
         </td>
         <td style="padding: 14px; vertical-align: top;">
           <div style="font-weight: 700; color: #dc2626;">✗ No (US Only)</div>
-          <div style="font-size: 11.5px; color: #475569; margin-top: 3px;">Direct US listings only ($60K estate tax risk)</div>
+          <div style="font-size: 11.5px; color: #475569; margin-top: 3px;">Direct US listings only ($60K Form 706-NA filing threshold)</div>
         </td>
         <td style="padding: 14px; vertical-align: top;">
           <div style="font-weight: 600; color: #0f172a;">Beginners wanting a clean mobile interface for direct US brand stocks</div>
@@ -359,7 +357,7 @@ A side-by-side comparison of the leading platforms used by Indian residents for 
         </td>
         <td style="padding: 14px; vertical-align: top;">
           <div style="font-weight: 700; color: #dc2626;">✗ No (US Only)</div>
-          <div style="font-size: 11.5px; color: #475569; margin-top: 3px;">Direct US listings only ($60K estate tax risk)</div>
+          <div style="font-size: 11.5px; color: #475569; margin-top: 3px;">Direct US listings only ($60K Form 706-NA filing threshold)</div>
         </td>
         <td style="padding: 14px; vertical-align: top;">
           <div style="font-weight: 600; color: #0f172a;">Investors wanting an all-in-one app to track domestic and US portfolios together</div>
@@ -410,10 +408,10 @@ A side-by-side comparison of the leading platforms used by Indian residents for 
    - Ensure Form W-8BEN is electronically signed to secure **0% US capital gains tax** and the reduced **25% dividend withholding tax**.
 3. **Step 3: Fund the Account &amp; Plan for TCS:**
    - Initiate outward remittance through your bank's net banking portal under LRS by submitting Form A2.
-   - Factor in bank forex markup (typically 0.5% to 1.5%). Keep remittances under ₹7 Lakh per financial year to stay at 0% TCS (or up to ₹14 Lakh combined across spouses).
+   - Factor in bank forex markup (typically 0.5% to 1.5%). With no other LRS remittances in the year, investment remittances up to ₹10 Lakh remain within the 0% TCS threshold. Spouses who are genuine separate remitters and investment owners may each use their own ₹10 Lakh threshold, or ₹20 Lakh combined.
 4. **Step 4: Build a Broad Market Portfolio &amp; Consider Irish ETFs:**
    - Rather than stock picking individual speculative names, build your core around low-cost index ETFs tracking the **S&P 500 (VOO or CSPX)** or an **All-World Index (VWRA)**.
-   - As your foreign portfolio approaches $50,000, systematically transition new capital into **Irish-domiciled UCITS ETFs (CSPX / VUAA)** via IBKR to eliminate the 40% US Estate Tax trap.
+   - As direct US-situated assets approach the $60,000 filing threshold, review the Form 706-NA and estate-tax implications with a qualified adviser. Before choosing alternatives such as **Irish-domiciled UCITS ETFs (CSPX / VUAA)**, verify fund domicile and the consequences for your own tax residence and circumstances.
 5. **Step 5: Maintain Regulatory Compliance &amp; File Schedule FA:**
    - Obtain annual account statements and transaction summaries from your broker.
    - Report all foreign assets, bank balances, and dividends in **Schedule FA** when filing your Indian Income Tax Return (using ITR-2 or ITR-3).
@@ -502,14 +500,17 @@ The Indian equity market continues to offer compelling domestic expansion opport
 
 Beginners can take their first global steps through domestic Indian Feeder Funds, while investors deploying larger sums can open direct international brokerage accounts to build dollar-denominated assets across broad-market indices like the S&P 500.
 
-**By adhering to RBI LRS compliance, optimizing the ₹7 Lakh TCS threshold, and reporting accurately in Schedule FA, you can effectively participate as a global shareholder in the world's most innovative enterprises.**
+**By adhering to RBI LRS compliance, planning around the ₹10 Lakh TCS threshold and aggregate LRS usage, and reporting accurately in Schedule FA, you can effectively participate as a global shareholder in the world's most innovative enterprises.**
 
 ---
 
 > **Disclaimer:** This article is for informational and educational purposes only and does not constitute an investment recommendation or financial advice. International investments carry foreign exchange volatility, market risks, and regulatory cross-border nuances. Consult a Chartered Accountant (CA) or SEBI-registered Investment Advisor (RIA) before committing capital.
 
 ### Official Resources &amp; Regulatory Links:
-- [Reserve Bank of India — LRS Scheme FAQs](https://www.rbi.org.in/)
+- [Press Information Bureau — Union Budget 2025-26: LRS TCS threshold increased from ₹7 Lakh to ₹10 Lakh](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2098353&lang=2&reg=3)
+- [ICICI Bank — Outward-remittance FAQs and practical TCS examples](https://www.icici.bank.in/personal-banking/accounts/outward-remittance/outward-remittance-faqs)
+- [Reserve Bank of India — Master Direction: Liberalised Remittance Scheme](https://www.rbi.org.in/scripts/BS_ViewMasterDirections.aspx?id=10192)
+- [US IRS — Nonresident estates, US-situated assets and the $60,000 Form 706-NA filing threshold](https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns)
 - [RBI Database on Indian Economy (DBIE) — Historical Exchange Rates](https://dbie.rbi.org.in/)
 - [Federal Reserve Bank of St. Louis (FRED) — USD/INR Spot Exchange Rate History](https://fred.stlouisfed.org/series/DEXINUS)
 - [Income Tax Department of India — TCS &amp; Foreign Assets Reporting](https://www.incometax.gov.in/)

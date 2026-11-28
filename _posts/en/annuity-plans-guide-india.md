@@ -4,7 +4,7 @@ language: en
 eleventyExcludeFromCollections: false
 description: "A guide to annuities, their main types, when to buy them, who they suit, NPS requirements, leading providers and alternatives."
 date: 2026-11-05
-lastModified: 2026-11-05
+lastModified: 2026-11-28
 ogImage: "/assets/images/annuity-plans-banner.jpg"
 topics:
   - Retirement
@@ -32,7 +32,7 @@ An important concern for anyone planning retirement is: **"Will my retirement sa
 
 An **annuity**, or pension paid in instalments, is an income-protection arrangement intended to provide lifelong financial security for private-sector employees, IT workers and self-employed people who do not have a guaranteed monthly income like that provided to government employees under the former Old Pension Scheme (OPS).
 
-The article also discusses the requirement for subscribers to the **National Pension System (NPS)** to use a specified portion of their savings to purchase an annuity on retirement at age 60.
+The article also explains how **National Pension System (NPS)** annuity and withdrawal rules vary by subscriber category, exit event and corpus band; there is no single 40% rule for every subscriber.
 
 ---
 
@@ -114,13 +114,13 @@ When taking out an annuity, you must choose one of the following five options. E
 <details open style="margin-bottom: 14px; border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #ffffff;">
 <summary style="padding: 14px 18px; cursor: pointer; font-weight: 700; color: #0f766e; background: #f0fdfa; border-bottom: 1px solid #cbd5e1; display: flex; justify-content: space-between; align-items: center;">
   <span>2. Life Annuity with Return of Purchase Price (ROP)</span>
-  <span style="font-size: 11px; padding: 3px 9px; border-radius: 9999px; background: #d1fae5; color: #065f46; font-weight: 600; white-space: nowrap;">Chosen by 80% of Buyers (~6.5%)</span>
+  <span style="font-size: 11px; padding: 3px 9px; border-radius: 9999px; background: #d1fae5; color: #065f46; font-weight: 600; white-space: nowrap;">Purchase price returned to heirs</span>
 </summary>
 <div style="padding: 16px 20px;">
 
 * **How it works:** Pension is paid monthly for the entire lifetime of the investor. The payout rate is about 1% to 2% lower than a simple life annuity (for example, around ₹63,000 – ₹68,000 annually for a ₹10 lakh purchase price).
 * **On death:** Upon the investor's demise, 100% of the initial capital paid for the policy is returned to the nominee (family) tax-free.
-* **Why it is popular:** Because it provides peace of mind that the principal safely returns to the family, this is the primary plan chosen by more than 80% of annuity buyers in India.
+* **Why it is considered:** Investors who want the original purchase price returned to their family may prefer this option. No reliable, dated official industry-wide percentage for how many Indian buyers select this option is asserted here.
 
 </div>
 </details>
@@ -234,18 +234,44 @@ An annuity is not a tool for **wealth creation**; it is an instrument for **inco
 
 The Pension Fund Regulatory and Development Authority (PFRDA) has established clear guidelines regarding mandatory annuity purchases under the National Pension System:
 
-<img src="../../../assets/images/nps-exit-annuity-rules-flow-en.svg" alt="Illustrative NPS exit and annuity rules flowchart" width="1200" height="840" style="display:block;max-width:100%;height:auto;border-radius:12px;margin:20px 0;">
+The table below summarizes **Schedule I of the PFRDA Exit Regulations, last amended on 16 December 2025**. “Lump sum” includes an entire lump sum, systematic lump-sum withdrawal, systematic unit redemption or another approved option where the row permits it. “Balance via SUR/annuity” abbreviates the alternatives listed for the middle corpus band. [Official PFRDA/NPS Trust regulations—Schedule I](https://npstrust.org.in/sites/default/files/act-and-regulations-documents/exits-and-withdrawals-under-the-national-pension-system-regulations-2015-last-amended-on-16-december-2025.pdf).
+
+| Subscriber category | Exit event | Corpus at exit | Permitted withdrawal/use | Minimum annuity |
+| :--- | :--- | :--- | :--- | :--- |
+| **Government sector** | Retirement / qualifying discharge | ≤ ₹8 lakh | Option for 100% withdrawal; or up to 60% withdrawal | 0% under full-withdrawal option, or at least 40% |
+| **Government sector** | Retirement / qualifying discharge | > ₹8 lakh–≤ ₹12 lakh | Up to ₹6 lakh; balance through SUR for at least six years / annuity / approved option; or 60%/40% | Depends on chosen route |
+| **Government sector** | Retirement / qualifying discharge | > ₹12 lakh | Up to 60% withdrawal | At least 40% |
+| **Government sector** | Resignation / removal / premature closure | ≤ ₹5 lakh | Option for 100% withdrawal; or up to 20% withdrawal | 0% under full-withdrawal option, or at least 80% |
+| **Government sector** | Resignation / removal / premature closure | > ₹5 lakh | Up to 20% withdrawal | At least 80% |
+| **Government sector** | Death | ≤ ₹8 lakh | Nominee/heir may choose 100% withdrawal; or up to 20% withdrawal | 0% under full-withdrawal option, or at least 80% |
+| **Government sector** | Death | > ₹8 lakh–≤ ₹12 lakh | Up to ₹6 lakh; balance via SUR/annuity; or 20%/80% | Depends on chosen route |
+| **Government sector** | Death | > ₹12 lakh | Up to 20% withdrawal | At least 80% |
+| **Non-government sector** | ≥15 years' subscription / age 60 / superannuation / physical incapacitation | ≤ ₹8 lakh | Option for 100% withdrawal; or up to 80% withdrawal | 0% under full-withdrawal option, or at least 20% |
+| **Non-government sector** | Same normal exit | > ₹8 lakh–≤ ₹12 lakh | Up to ₹6 lakh; balance via SUR/annuity; or 80%/20% | Depends on chosen route |
+| **Non-government sector** | Same normal exit | > ₹12 lakh | Up to 80% withdrawal | At least 20% |
+| **Non-government sector** | Voluntary / premature exit | ≤ ₹5 lakh | Option for 100% withdrawal; or up to 20% withdrawal | 0% under full-withdrawal option, or at least 80% |
+| **Non-government sector** | Voluntary / premature exit | > ₹5 lakh | Up to 20% withdrawal | At least 80% |
+| **Non-government sector** | Death | Any corpus | Nominee/heir may choose up to 100% withdrawal or up to 100% annuity | No mandatory minimum |
+| **Individual who joined NPS at age 60+** | Exit | ≤ ₹12 lakh | Option for 100% withdrawal; or up to 80% withdrawal | 0% under full-withdrawal option, or at least 20% |
+| **Individual who joined NPS at age 60+** | Exit | > ₹12 lakh | Up to 80% withdrawal | At least 20% |
+| **NPS-Lite / Swavalamban** | Exit at age 60 | ≤ ₹2 lakh | Option for 100% withdrawal; or up to 60% withdrawal | 0% under full-withdrawal option, or at least 40% |
+| **NPS-Lite / Swavalamban** | Exit at age 60 | > ₹2 lakh | Up to 60% withdrawal | At least 40% |
+| **NPS-Lite / Swavalamban** | Exit before age 60 | ≤ ₹2 lakh | Option for 100% withdrawal; or up to 20% withdrawal | 0% under full-withdrawal option, or at least 80% |
+| **NPS-Lite / Swavalamban** | Exit before age 60 | > ₹2 lakh | Up to 20% withdrawal | At least 80% |
+| **NPS-Lite / Swavalamban** | Death | Any corpus | Up to 100% withdrawal or annuity | No mandatory minimum |
+
+> **Withdrawal eligibility is not tax exemption:** Schedule I's permission to withdraw an amount does not by itself make the whole amount tax-free. Income-tax Act Section 10(12A) currently exempts an NPS payment on closure/opt-out only **to the extent it does not exceed 60% of the total amount payable**. Therefore, a regulatory option allowing 100% withdrawal of a corpus up to ₹8 lakh should not be described automatically as “100% tax-free.” Money allocated to purchase an annuity is not a cash withdrawal to the subscriber at that point; subsequent annuity pension payments are generally taxable at the applicable slab rate. [Income Tax Department—NPS Sections 10(12A)/(12B) summary](https://wmstatic-prd.incometaxindia.gov.in/documents/20117/42998/Employees-Benefits-allowable_2026-05-22_04-58-13_7dd215_en.pdf/bc61bae9-7c2c-2c12-e8c9-75ee0f29c05c?download=true&t=1779475504309&version=2.0).
 
 <details open style="margin-bottom: 14px; border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #ffffff;">
 <summary style="padding: 14px 18px; cursor: pointer; font-weight: 700; color: #047857; background: #f0fdfa; border-bottom: 1px solid #cbd5e1; display: flex; justify-content: space-between; align-items: center;">
   <span>1. Normal Retirement at Age 60 or Above (Superannuation / Exit at 60+)</span>
-  <span style="font-size: 11px; padding: 3px 9px; border-radius: 9999px; background: #d1fae5; color: #065f46; font-weight: 600; white-space: nowrap;">40% Mandatory</span>
+  <span style="font-size: 11px; padding: 3px 9px; border-radius: 9999px; background: #d1fae5; color: #065f46; font-weight: 600; white-space: nowrap;">Varies by category and corpus</span>
 </summary>
 <div style="padding: 16px 20px;">
 
-* **Minimum 40% annuity mandate:** Upon reaching 60 years of age, you are legally required to utilize at least **40% of the accumulated NPS corpus** to purchase an annuity policy from a PFRDA-empanelled Annuity Service Provider (ASP).
-* **Up to 60% lump-sum withdrawal:** The remaining 60% of the corpus can be withdrawn as a lump sum. Under Section 10(12A) of the Income Tax Act, this entire 60% lump sum is **100% tax-free**.
-* **Important small corpus exemption:** If your total accumulated NPS corpus on the date of superannuation is **₹5,00,000 (₹5 lakh) or less**, you are exempt from buying an annuity. You are permitted to withdraw 100% of the corpus as a completely tax-free lump sum!
+* **Government normal exit:** Up to ₹8 lakh may be fully withdrawn; ₹8–12 lakh has the ₹6 lakh plus balance/SUR/annuity alternatives; above ₹12 lakh requires at least 40% annuity.
+* **Qualifying non-government normal exit:** Up to ₹8 lakh may be fully withdrawn; ₹8–12 lakh has the Schedule I alternatives; above ₹12 lakh requires only **20% minimum annuity**, with up to 80% withdrawal.
+* Full-withdrawal eligibility is not the same as full tax exemption; apply Section 10(12A) separately.
 
 </div>
 </details>
@@ -257,10 +283,8 @@ The Pension Fund Regulatory and Development Authority (PFRDA) has established cl
 </summary>
 <div style="padding: 16px 20px;">
 
-* If a subscriber has completed at least 5 years in NPS and chooses voluntary early retirement before age 60:
-  * It is mandatory to use **at least 80% of the accumulated corpus to purchase an annuity**.
-  * Only **20% of the corpus** can be withdrawn as a lump sum.
-* **Exemption:** For premature exits, 100% lump-sum withdrawal is permitted only if the total accumulated corpus is **₹2,50,000 (₹2.5 lakh) or less**.
+* Premature-exit treatment depends on subscriber category. For government resignation/removal and non-government voluntary exit, a corpus up to **₹5 lakh** has a 100% withdrawal option; above that, generally up to 20% may be withdrawn and at least 80% is annuitized.
+* NPS-Lite/Swavalamban uses a separate **₹2 lakh** small-corpus threshold for exit before 60; it should not be applied to mainstream government or non-government NPS accounts.
 
 </div>
 </details>
@@ -272,8 +296,8 @@ The Pension Fund Regulatory and Development Authority (PFRDA) has established cl
 </summary>
 <div style="padding: 16px 20px;">
 
-* **All Citizens Model:** In the event of the subscriber's demise, the nominee has the right to receive 100% of the corpus as a lump sum, or elect to purchase an annuity.
-* **Government Sector Subscribers:** If a government employee passes away while in service, government rules require that at least 80% of the corpus be utilized to purchase a default family pension annuity for the surviving spouse.
+* **Non-government sector:** On death, the nominee/legal heir may choose up to 100% withdrawal or up to 100% annuity, irrespective of corpus size.
+* **Government sector:** Death benefits vary by corpus band—up to ₹8 lakh has a 100% withdrawal option; ₹8–12 lakh has Schedule I alternatives; above ₹12 lakh generally permits up to 20% withdrawal with at least 80% annuity.
 
 </div>
 </details>
@@ -285,8 +309,8 @@ The Pension Fund Regulatory and Development Authority (PFRDA) has established cl
 </summary>
 <div style="padding: 16px 20px;">
 
-* The **SLW** facility introduced by PFRDA allows subscribers to withdraw their 60% lump-sum entitlement in periodic monthly, quarterly, semi-annual, or annual instalments up to age 75, rather than taking it all at once.
-* **Please note:** This SLW facility applies only to the 60% lump-sum portion; the requirement to purchase an annuity with the remaining 40% continues without change.
+* Schedule I permits lump-sum withdrawal, systematic lump-sum withdrawal, systematic unit redemption and other approved options in several exit rows. For the ₹8–12 lakh middle band, systematic unit redemption of the balance for at least six years may be one route.
+* There is no universal “60% SLW plus 40% annuity” formula. Use the row matching the subscriber category, exit event and corpus band.
 
 </div>
 </details>
@@ -459,6 +483,8 @@ A side-by-side comparison of the key retirement income instruments available in 
    Upon the demise of the annuitant, the lump-sum principal refunded to the nominee under Return of Purchase Price (ROP) options is generally **100% tax-exempt** under Section 10(10D) of the Income Tax Act.
 3. **Tax Deducted at Source (TDS) and Form 15H:**  
    Life insurance companies deduct TDS if total annual annuity payments exceed statutory limits. Senior citizens whose total estimated taxable income falls below the exemption limit can submit **Form 15H** at the beginning of each financial year to avoid TDS deductions.
+4. **Apply a separate tax test to NPS exit withdrawals:**
+   The amount that Schedule I permits a subscriber to withdraw is not the same as the exemption under Income-tax Act Section 10(12A). The current statutory exemption on closure/opt-out is limited to 60% of the total amount payable; a 100% regulatory withdrawal option therefore should not automatically be described as fully tax-free.
 
 </div>
 </details>
@@ -542,12 +568,12 @@ During retirement, you require capital safety and liquidity for day-to-day livin
 
 <details style="margin-bottom: 14px; border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #ffffff;">
 <summary style="padding: 14px 18px; cursor: pointer; font-weight: 700; color: #0f766e; background: #f0fdfa; border-bottom: 1px solid #cbd5e1; display: flex; justify-content: space-between; align-items: center;">
-  <span>4. Can I convert more than 40%—or even 100%—of my NPS corpus into an annuity?</span>
+  <span>4. Can I annuitize more than the mandatory share of my NPS corpus?</span>
   <span style="font-size: 11px; padding: 3px 9px; border-radius: 9999px; background: #e0f2fe; color: #0369a1; font-weight: 600; white-space: nowrap;">NPS Rule</span>
 </summary>
 <div style="padding: 16px 20px;">
 
-**Answer:** Yes, absolutely. The NPS rule requiring a 40% annuity allocation is merely the minimum mandatory threshold. If you have adequate liquid funds elsewhere and prefer maximizing your guaranteed lifelong monthly pension, you are fully entitled to convert 80% or even 100% of your NPS corpus into an annuity.
+**Answer:** First identify the applicable subscriber category, exit event and corpus band. Schedule I uses different minimums—for example, generally 40% for government-sector normal exit, 20% for a qualifying non-government normal exit, and 80% for specified premature or voluntary exits—with full-withdrawal options for some small corpuses. A subscriber may choose more annuity where the approved options permit it, but there is no universal “40% minimum” rule for every exit.
 
 </div>
 </details>
@@ -578,7 +604,7 @@ During retirement, you require capital safety and liquidity for day-to-day livin
 
 1. **Do you actually need an annuity?** If you already receive an inflation-indexed government pension or substantial rental income covering all living expenses, an annuity may be redundant. Annuities are primarily for those lacking guaranteed floor income.
 2. **Prioritize Return of Purchase Price (ROP):** If passing your capital to your heirs or surviving spouse is important, choose 'Life Annuity with Return of Purchase Price' or 'Joint Life with ROP'.
-3. **Check NPS small-corpus exemptions:** If your accumulated NPS corpus is ₹5 lakh or less at superannuation, you can withdraw 100% tax-free without buying an annuity, and redirect those funds to higher-yielding avenues like SCSS.
+3. **Check the applicable NPS exit row:** Schedule I varies by subscriber category, normal/premature/death exit and corpus band. Do not treat withdrawal eligibility as a tax exemption; test Section 10(12A) separately.
 4. **Compare rates across leading ASPs:** Compare prevailing payout rates across major providers like LIC, SBI Life, HDFC Life, and ICICI Prudential on the PFRDA or IRDAI portals to capture the most competitive rate.
 5. **Factor in tax implications:** Remember that annuity pension payouts are taxable at your personal income tax slab rate. Plan your monthly post-tax cash flows accordingly.
 
@@ -596,3 +622,7 @@ During retirement, you require capital safety and liquidity for day-to-day livin
 * [Inflation Calculator](../../calculators/inflation-calculator.html) — Measure how inflation erodes purchasing power over time.
 * [Savings and Debt Instruments in India](../savings-and-debt-instruments-india/) — A comprehensive comparison of SCSS, PPF, bank FDs, and bonds.
 * [Insurance Products in India](../insurance-products-in-india/) — A guide to life, health and other insurance covers.
+
+### Official References:
+* [PFRDA NPS Exit Regulations—last amended 16 December 2025; Schedule I](https://npstrust.org.in/sites/default/files/act-and-regulations-documents/exits-and-withdrawals-under-the-national-pension-system-regulations-2015-last-amended-on-16-december-2025.pdf)
+* [Income Tax Department—NPS Sections 10(12A)/(12B) exemption summary](https://wmstatic-prd.incometaxindia.gov.in/documents/20117/42998/Employees-Benefits-allowable_2026-05-22_04-58-13_7dd215_en.pdf/bc61bae9-7c2c-2c12-e8c9-75ee0f29c05c?download=true&t=1779475504309&version=2.0)

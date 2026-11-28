@@ -4,7 +4,7 @@ eleventyExcludeFromCollections: false
 title: "The Importance of Writing a Will: Complete Guide to Succession and Estate Planning in India"
 description: "A comprehensive guide on why writing a Will is critical to ensure peaceful asset transmission without family disputes, covering legal procedures, Nominee vs Legal Heir distinctions, Indian succession laws, and online Will-writing platforms."
 date: 2026-10-17
-lastModified: 2026-10-19
+lastModified: 2026-11-28
 ogImage: "/assets/images/will-writing-banner.jpg"
 topics:
   - Will & Testament
@@ -173,7 +173,7 @@ In the absence of a Uniform Civil Code (UCC), intestate succession in India is g
 * **Applicability:** Governs intestate succession for Christians and Parsis. Crucially, Part VI of this Act serves as the foundational legal framework governing the **drafting, execution, attestation, and probate of all testamentary Wills** across India (regardless of religion, with specific exceptions for Muslims).
 * **Key Provisions:**
   * The testator must be at least 18 years of age and of sound mind (Section 59).
-  * The Will must be attested by at least **two competent witnesses** in the physical presence of the testator (Section 63).
+  * The Will must be attested by at least **two competent witnesses**. Each witness may either see the testator sign or receive the testator's personal acknowledgment of the signature; the witnesses need not attend together. Each witness must sign in the testator's presence (Section 63).
   * In Christian intestate succession, one-third (1/3rd) of the estate goes to the widow, and the remaining two-thirds (2/3rds) are distributed equally among children.
 * [Official Central Statute: Indian Succession Act, 1925 (indiacode.nic.in)](https://www.indiacode.nic.in/handle/123456789/2385)
 
@@ -300,10 +300,10 @@ If you have children under 18 years of age, nominate a legal guardian to oversee
 </summary>
 <div style="padding: 16px 20px;">
 
-Under Section 63 of the Indian Succession Act, you must sign the Will in the physical presence of **at least two independent attesting witnesses**, who must then sign in your presence and in the presence of each other.
+Under Section 63 of the Indian Succession Act, a Will must be attested by **at least two witnesses**. Each witness may either see you sign (or see another person sign at your direction) or receive your personal acknowledgment of that signature. **The two witnesses do not have to be present at the same time or sign in each other's presence.** Each witness must, however, sign the Will in your presence ([Indian Succession Act, 1925—Section 63, India Code](https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_3_20_00058_192539_1523349789879&type=act)).
 * **The Golden Rule:** **Beneficiaries (and their spouses) must NEVER act as attesting witnesses!** Under Indian law, an attestation by a beneficiary renders their bequest void.
 * **Appoint Witnesses 15-20 Years Younger:** Avoid selecting peers of similar age. Choose credible witnesses who are **15 to 20 years younger** and in good health, ensuring they will likely be alive to testify during probate proceedings or sub-registrar verifications.
-* **3 to 4 Witnesses Recommended:** While the law mandates a minimum of 2 witnesses, having 3 or 4 credible, non-beneficiary witnesses provides an unshakeable legal defense.
+* **Additional Witnesses:** The statute requires at least two witnesses. In an appropriate case, additional credible, non-beneficiary witnesses may provide evidentiary redundancy, but they do not guarantee that the Will is valid or immune from challenge.
 
 </div>
 </details>
@@ -372,7 +372,7 @@ Never sign only on the final execution page. The testator and witnesses should s
 <div style="padding: 16px 20px;">
 
 Under Section 18 of the Registration Act, 1908, **registering a Will is completely optional (not legally mandatory).**
-* **Legal Standing:** A Will executed on plain paper and signed before two witnesses is 100% legally valid. No expensive stamp paper is required.
+* **Legal Standing:** A Will does not require stamp paper. Its execution and attestation must comply with Section 63; no document should be described as automatically or “100%” valid without considering capacity, free consent and other applicable requirements.
 * **Why Registration is Recommended:** Registering the Will at the Sub-Registrar's Office (SRO) provides substantial evidentiary weight. The Registrar verifies identity and mental capacity, making it exceptionally difficult for disgruntled parties to claim forgery or fabrication.
 
 </div>
@@ -387,7 +387,7 @@ Under Section 18 of the Registration Act, 1908, **registering a Will is complete
 
 Recording a brief video of the execution ceremony on a smartphone has become modern best practice:
 * **What to Record:** The testator reading a brief summary of their declarations, signing the document in the presence of witnesses, and the witnesses signing in the testator's presence.
-* **Legal Strength:** Serves as admissible electronic evidence (under the Bharatiya Sakshya Adhiniyam, 2023) to dismantle bad-faith allegations of lack of testamentary capacity or undue influence.
+* **Evidentiary Value:** A properly preserved video may support other evidence if testamentary capacity, undue influence or coercion is later disputed. It is **not conclusive or irrebuttable proof**: the court assesses authenticity, completeness, context and all surrounding evidence. Recording a video does not replace Section 63's execution and attestation requirements.
 
 </div>
 </details>
@@ -582,13 +582,15 @@ In modern India, reputable legal-tech platforms allow individuals to draft legal
 <h2 id="faqs">Frequently Asked Questions (FAQs)</h2>
 
 ### 1. Is Stamp Paper required to write a Will?
-**Answer:** No. Indian law does not require a Will to be written on stamp paper. A Will handwritten or typed on plain paper and signed in the presence of two witnesses is 100% legally enforceable.
+**Answer:** No. Indian law does not require a Will to be written on stamp paper. A handwritten or typed Will on plain paper may be valid when its execution and attestation comply with Section 63 and the other applicable requirements.
 
 ### 2. Is a handwritten Will (Holograph Will) legally valid in India?
 **Answer:** Yes, entirely valid. A Will written completely in the testator's own handwriting is known legally as a *Holograph Will*. Provided it is signed and attested by two witnesses, courts accord it full validity.
 
 ### 3. What is Probate, and is it mandatory across India?
-**Answer:** Probate is a certificate issued by a competent civil court certifying the genuineness and validity of a Will, empowering the Executor to administer the estate. Under Sections 57 and 213 of the Indian Succession Act, Probate is **mandatory only for Wills executed by Hindus, Buddhists, Jains, or Sikhs within the historical presidency towns of Chennai, Mumbai, and Kolkata, or where immovable property covered by the Will is situated within these metropolitan limits.** For the rest of India, Probate is optional unless specifically directed by a court.
+**Answer:** Probate is the copy of a Will certified under the seal of a competent court with a grant of administration to the executor. The former Chennai–Mumbai–Kolkata mandatory-probate answer relied on Section 213. **The Repealing and Amending Act, 2025 (Act 37 of 2025) omitted Section 213 with effect from 20 December 2025**, so that repealed provision no longer supports a blanket presidency-town probate requirement ([updated Indian Succession Act and Section 213 note](https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_3_20_00058_192539_1523349789879&type=act); [Repealing and Amending Act, 2025](https://www.indiacode.nic.in/bitstream/123456789/22046/1/A2025-37.pdf)).
+
+Probate has not disappeared from the Act. An executor may still seek it under the applicable probate provisions where the Will or the executor's authority is disputed, where an institution handling title or transfer asks for a court grant, or where the executor wants court-recognized authority to administer the estate. Whether it is appropriate depends on the facts, location of assets, jurisdiction and procedural requirements; obtain case-specific legal advice.
 
 ### 4. How many times can a Will be revised?
 **Answer:** You can modify, amend, or revoke your Will as many times as you desire during your lifetime. The last validly executed Will (Last Will and Testament) supersedes all earlier iterations.
@@ -617,7 +619,8 @@ In modern India, reputable legal-tech platforms allow individuals to draft legal
 
 ## Official Statutory Links
 
-* [Indian Succession Act, 1925 (India Code)](https://www.indiacode.nic.in/handle/123456789/2385)
+* [Indian Succession Act, 1925—updated text including Section 63 and the omitted Section 213 note (India Code)](https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_3_20_00058_192539_1523349789879&type=act)
+* [Repealing and Amending Act, 2025—omission of Section 213 (India Code)](https://www.indiacode.nic.in/bitstream/123456789/22046/1/A2025-37.pdf)
 * [Hindu Succession Act, 1956 (India Code)](https://www.indiacode.nic.in/handle/123456789/1702)
 * [Muslim Personal Law (Shariat) Application Act, 1937 (India Code)](https://www.indiacode.nic.in/handle/123456789/2416)
 * [Special Marriage Act, 1954 (India Code)](https://www.indiacode.nic.in/handle/123456789/1387)

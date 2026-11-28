@@ -158,9 +158,9 @@
     <!-- Cons Box -->
     <rect x="15" y="210" width="330" height="78" rx="8" fill="#fffbeb" stroke="#fef3c7" stroke-width="1"/>
     <text x="23" y="227" class="section-heading" fill="#b45309">✗ குறைகள் &amp; எச்சரிக்கைகள் (Cons):</text>
-    <text x="23" y="245" class="bullet-text">• ₹7L-க்கு மேல் 20% TCS பண முடக்கம் உண்டு.</text>
+    <text x="23" y="245" class="bullet-text">• ₹10L-க்கு மேற்பட்ட தகுதியான தொகைக்கு 20% TCS உண்டு.</text>
     <text x="23" y="262" class="bullet-text">• SWIFT &amp; Forex மார்க்-அப் வங்கிக் கட்டணம்.</text>
-    <text x="23" y="279" class="bullet-text">• $60K-க்கு மேல் 40% US எஸ்டேட் வரி ஆபத்து.</text>
+    <text x="23" y="279" class="bullet-text">• US சொத்து $60K-ஐத் தாண்டினால் 706-NA filing தேவைப்படலாம்.</text>
 
     <!-- LRS & Tax Info -->
     <rect x="15" y="294" width="330" height="52" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
@@ -222,8 +222,8 @@
 
     <text x="56" y="27" class="footer-title-tamil">🌟 முதலீட்டாளர்களின் தங்கச் சமநிலை உத்தி (The Golden Takeaway):</text>
     <text x="56" y="47" class="footer-desc-tamil">• தொடக்க நிலை முதலீட்டாளர்கள் இந்திய ஃபீடர் ஃபண்டுகள் (Feeder FoF) வழியே எளிய SIP அமைப்பதே அலைச்சலற்ற சிறந்த வழி!</text>
-    <text x="56" y="65" class="footer-desc-tamil">• நேரடி US பங்குகள் / ETFs முதலீட்டாளர்கள் ஆண்டிற்கு ₹7 லட்சத்திற்குள் அனுப்புவதன் மூலம் 20% TCS பண முடக்கத்தைத் தவிர்க்கலாம்.</text>
-    <text x="56" y="83" class="footer-desc-tamil">• $60,000-க்கு மேல் அமெரிக்க 40% எஸ்டேட் வரியைத் தவிர்க்க அயர்லாந்தில் பதிவு செய்யப்பட்ட (Irish-Domiciled) Irish UCITS ETFs-ஐத் தேர்ந்தெடுக்கவும்.</text>
+    <text x="56" y="65" class="footer-desc-tamil">• நேரடி US பங்குகள் / ETFs முதலீட்டாளர்களுக்கு ₹10 லட்சத்தைத் தாண்டிய தகுதியான LRS தொகைக்கு 20% TCS பொருந்தும்.</text>
+    <text x="56" y="83" class="footer-desc-tamil">• US-situated சொத்துகள் $60,000-ஐத் தாண்டினால் பொதுவாக Form 706-NA filing தேவை; தனிப்பட்ட வரி ஆலோசனை பெறவும்.</text>
   </g>
   <text id="brand-watermark" x="600" y="647" text-anchor="middle" font-family="'Noto Sans Tamil', 'Tamil Sangam MN', 'Latha', sans-serif" font-size="16" font-weight="700" fill="#0D7377" aria-hidden="true">நிதிப்பேழை</text>
 </svg>

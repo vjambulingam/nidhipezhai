@@ -249,12 +249,12 @@
     <text x="20" y="23" class="tcs-section-title">மூலத்தில் வரி வசூல் (TCS - Tax Collected at Source) விதிகள் &amp; பணப்பரிமாற்ற வரம்புகள்</text>
     <text x="1060" y="23" text-anchor="end" class="tcs-section-sub">Finance Act விதிகள் (ஒரு நிதியாண்டிற்கான வரம்பு)</text>
 
-    <!-- Sub-card 1: 0% TCS (Up to ₹7 Lakhs) -->
+    <!-- Sub-card 1: 0% TCS (Up to ₹10 Lakhs) -->
     <g transform="translate(18, 46)">
       <rect width="512" height="122" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
       <rect width="512" height="4" rx="2" fill="#16a34a"/>
 
-      <text x="16" y="24" class="tcs-card-title" fill="#166534">ஆண்டுக்கு ₹7,00,000 வரை பணப்பரிமாற்றம்</text>
+      <text x="16" y="24" class="tcs-card-title" fill="#166534">ஆண்டுக்கு ₹10,00,000 வரை பணப்பரிமாற்றம்</text>
       
       <!-- 0% TCS Badge -->
       <rect x="348" y="9" width="148" height="22" rx="11" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
@@ -272,12 +272,12 @@
       <text x="34" y="103" class="tcs-desc">பண முடக்கம் பூஜ்ஜியம்; தொடக்க நிலை முதலீட்டாளர்களுக்கு மிகவும் உகந்தது.</text>
     </g>
 
-    <!-- Sub-card 2: 20% TCS (Above ₹7 Lakhs) -->
+    <!-- Sub-card 2: 20% TCS (Above ₹10 Lakhs) -->
     <g transform="translate(550, 46)">
       <rect width="512" height="122" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
       <rect width="512" height="4" rx="2" fill="#d97706"/>
 
-      <text x="16" y="24" class="tcs-card-title" fill="#92400e">ஆண்டுக்கு ₹7,00,000-க்கு மேல் பரிமாற்றம்</text>
+      <text x="16" y="24" class="tcs-card-title" fill="#92400e">ஆண்டுக்கு ₹10,00,000-க்கு மேல் பரிமாற்றம்</text>
       
       <!-- 20% TCS Badge -->
       <rect x="340" y="9" width="156" height="22" rx="11" fill="#fef3c7" stroke="#fde68a" stroke-width="1"/>
@@ -286,7 +286,7 @@
       <line x1="16" y1="38" x2="496" y2="38" stroke="#fef3c7" stroke-width="1"/>
 
       <circle cx="24" cy="56" r="2.5" fill="#d97706"/>
-      <text x="34" y="59" class="tcs-desc">₹7 லட்சத்தைத் தாண்டிய கூடுதல் தொகைக்கு மட்டும் <tspan font-weight="700" fill="#92400e">20% TCS</tspan> பிடித்தம் உண்டு.</text>
+      <text x="34" y="59" class="tcs-desc">₹10 லட்சத்தைத் தாண்டிய தகுதியான கூடுதல் தொகைக்கு மட்டும் <tspan font-weight="700" fill="#92400e">20% TCS</tspan> பிடித்தம் உண்டு.</text>
 
       <circle cx="24" cy="78" r="2.5" fill="#d97706"/>
       <text x="34" y="81" class="tcs-desc"><tspan font-weight="700" fill="#92400e">இது கூடுதல் வரி அல்ல:</tspan> உங்கள் PAN கணக்கில் சேமிக்கப்படும் முன்கூட்டிய வரி.</text>
@@ -304,8 +304,8 @@
       <text x="84" y="27" class="tip-title">💡 குடும்ப உத்தி (Tip)</text>
 
       <!-- Tip Text (2 clean, spacious lines) -->
-      <text x="172" y="21" class="tip-line">கணவன் மற்றும் மனைவி இருவரும் தலா ₹7 லட்சம் வீதம் தனித்தனியாகப் பணப்பரிமாற்றம் செய்தால்,</text>
-      <text x="172" y="37" class="tip-line">ஆண்டுக்கு மொத்தம் ₹14 லட்சம் வரை 0% TCS வரம்பிற்குள் எவ்வித பண முடக்கமுமின்றி முதலீடு செய்யலாம்!</text>
+      <text x="172" y="21" class="tip-line">கணவன் மற்றும் மனைவி இருவரும் தலா ₹10 லட்சம் வீதம் தங்களது முதலீட்டிற்குத் தனித்தனியாக அனுப்பினால்,</text>
+      <text x="172" y="37" class="tip-line">ஆண்டுக்கு மொத்தம் ₹20 லட்சம் வரை 0% TCS வரம்பிற்குள் அனுப்பலாம் (பிற LRS remittance இல்லாவிட்டால்).</text>
     </g>
   </g>
   <text id="brand-watermark" x="570" y="597" text-anchor="middle" font-family="'Noto Sans Tamil', 'Tamil Sangam MN', 'Latha', sans-serif" font-size="16" font-weight="700" fill="#0D7377" aria-hidden="true">நிதிப்பேழை</text>

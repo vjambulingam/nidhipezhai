@@ -181,14 +181,14 @@
     <text x="270" y="30" class="bullet-text">வங்கி நெட்பேங்கிங் Forex தளம் வழியே படிவம் A2 சமர்ப்பித்து SWIFT பரிமாற்றம் செய்தல்.</text>
 
     <circle cx="260" cy="49" r="2.5" fill="#d97706"/>
-    <text x="270" y="52" class="bullet-text">ஆண்டுக்கு ₹7L வரை 0% TCS; பண முடக்கம் இன்றி டாலர் வாலட்டிற்கு முழுத் தொகையும் செல்லும்.</text>
+    <text x="270" y="52" class="bullet-text">ஆண்டுக்கு ₹10L வரை 0% TCS; பிற LRS remittance-களையும் threshold கணக்கில் சேர்க்கவும்.</text>
 
     <circle cx="260" cy="71" r="2.5" fill="#d97706"/>
-    <text x="270" y="74" class="bullet-text">குடும்ப உத்தி: கணவன் + மனைவி தலா ₹7L வீதம் ஆண்டுக்கு ₹14 லட்சம் வரை மாற்றலாம்.</text>
+    <text x="270" y="74" class="bullet-text">தம்பதியர்: தனித்தனி remitter/முதலீடாக இருந்தால் தலா ₹10L; மொத்தம் ₹20L வரை 0% TCS.</text>
 
     <!-- Right Box: Summary Highlight Badge -->
     <rect x="830" y="14" width="232" height="52" rx="8" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
-    <text x="946" y="35" class="highlight-badge-title" fill="#b45309">₹7L வரை 0% TCS (பண முடக்கமில்லை)</text>
+    <text x="946" y="35" class="highlight-badge-title" fill="#b45309">₹10L வரை 0% TCS (பண முடக்கமில்லை)</text>
     <text x="946" y="52" class="highlight-badge-sub" fill="#64748b">24 - 48 மணிநேரத்தில் USD வரவு</text>
   </g>
 
@@ -218,7 +218,7 @@
     <text x="270" y="52" class="bullet-text">$50,000-க்கு மேல் முதலீட்டுத் தொகுப்பு வளரும்போது: அயர்லாந்து UCITS ETFs வாங்கவும்.</text>
 
     <circle cx="260" cy="71" r="2.5" fill="#16a34a"/>
-    <text x="270" y="74" class="bullet-text">அயர்லாந்து நிதிகள் மூலம் $60K அமெரிக்க எஸ்டேட் வரி 100% பூஜ்ஜியம்; டிவிடெண்ட் 15% மட்டுமே.</text>
+    <text x="270" y="74" class="bullet-text">US சொத்து $60K-ஐத் தாண்டினால் 706-NA filing தேவைப்படலாம்; fund domicile-ஐச் சரிபார்க்கவும்.</text>
 
     <!-- Right Box: Summary Highlight Badge -->
     <rect x="830" y="14" width="232" height="52" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
